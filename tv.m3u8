@@ -220,7 +220,6 @@ https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFX
 #EXTINF:-1 group-title="Кино",ТВ3 HD
 https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=riJeRs_4YONNBUd3HTYJXg&e=2068506933&scheme=https
 #EXTINF:-1 group-title="Общественные",Домашний
-https://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
 #EXTINF:-1 group-title="Общественные" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Домашний (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNY_2/variant.m3u8
@@ -251,9 +250,9 @@ http://195.64.140.147:10141/141
 #https://streaming.thestream.cyou/live/43-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:-1 tvg-name="Den Pobedy" group-title="Кино",День Победы
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Den_Pobedy.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NjMwNDAzMiwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk1Njk5MjMyLCJzZXNzaW9uX2lkIjoiMDE1ODY1NjAxMDQ3YjU3ZGNhMWEyNmM4YzZkMjk0NDQiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.iLoQtaIAu7ddrbWqkVUUkuuwH8ZT8EhB6yuP_-2dmX8
-#EXTINF:-1 group-title="Кино",Дом кино
+#EXTINF:-1 tvg-name="D Kino" group-title="Кино",Дом кино
 http://176.118.197.101/Dom_kino/index.m3u8
-#EXTINF:-1 group-title="Кино",Дом Кино Премиум HD
+#EXTINF:-1 tvg-name="HD Dom Kino premium" group-title="Кино",Дом Кино Премиум HD
 https://fs.uplink.kz/dom_kino_premium/mono.m3u8?token=onlinetv2
 #EXTINF:-1 group-title="Кино",Мосфильм. Золотая коллекция
 http://85.117.61.84/mosfilm/index.m3u8
