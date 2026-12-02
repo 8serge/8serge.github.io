@@ -255,10 +255,9 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=D_Kino.m3u8&serv
 #EXTINF:-1 tvg-name="HD Dom Kino premium" group-title="Кино",Дом Кино Премиум HD
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=HD_Dom_Kino_premium.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NjgwNjQ5MCwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk2MjAxNjkwLCJzZXNzaW9uX2lkIjoiNDUxMWFlY2NjNzE3N2Q0NjcxM2IwNTIxMjUwNTQwYzUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.IFny0UL856dN76tjbxjQQQqRPXnED44oFzsuy4CXSL0
 #EXTINF:-1 group-title="Кино",Мосфильм. Золотая коллекция
-http://85.117.61.84/mosfilm/index.m3u8
-#http://185.121.1.163:8083/Mosfilm/index.m3u8
+http://185.121.1.163:8083/Mosfilm/index.m3u8
 #EXTINF:-1 group-title="Кино",Ретро
-http://176.118.197.101/Retro/index.m3u8
+
 #EXTINF:-1 group-title="Кино",Советское кино
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 group-title="Кино",Классика Кино
