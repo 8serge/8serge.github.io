@@ -243,10 +243,9 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_CHE_4/variant.m3u8
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ_7/variant.m3u8
 #EXTINF:-1 group-title="Общественные",Ностальгия
+http://217.113.25.19:6333/play/a027/index.m3u8
+#EXTINF:-1 tvg-name="Pobeda" group-title="Кино",Победа HD
 
-#EXTINF:-1 group-title="Кино",Победа HD
-
-#https://streaming.thestream.cyou/live/43-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:-1 tvg-name="Den Pobedy" group-title="Кино",День Победы
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Den_Pobedy.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NjgwNjQ5MCwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk2MjAxNjkwLCJzZXNzaW9uX2lkIjoiNDUxMWFlY2NjNzE3N2Q0NjcxM2IwNTIxMjUwNTQwYzUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.IFny0UL856dN76tjbxjQQQqRPXnED44oFzsuy4CXSL0
 #EXTINF:-1 tvg-name="D Kino" group-title="Кино",Дом кино
@@ -285,34 +284,34 @@ https://cdn-dvr.ntv.ru/sledstvie/tracks-v1a1/mono.m3u8
 https://cdn-dvr.ntv.ru/svoya_igra/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Кино",Родное кино
-
+http://217.113.25.19:6333/play/a01y/index.m3u8
 #EXTINF:-1 group-title="Кино",Киносвидание
 https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
 #EXTINF:-1 group-title="Кино",Кинохит
 https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
 #EXTINF:-1 group-title="Кино",Кинокомедия
-
+http://185.46.16.239:8000/Fox_HD
 #EXTINF:-1 group-title="Кино",Киномикс
-
+http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="Кино",Кинопремьера HD
-
+http://217.113.25.19:6333/play/a012/index.m3u8
 #EXTINF:-1 group-title="Кино",Мужское кино
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино",Киносемья
-
+http://185.121.1.163:8083/Kinosemya/index.m3u8
 #EXTINF:-1 group-title="Кино",Киносерия
 
 #EXTINF:-1 group-title="Кино",Наше новое кино
 http://185.46.16.239:8000/Nickelodeon
 #EXTINF:-1 group-title="Кино",Комедия
+http://217.113.25.19:6333/play/a01a/index.m3u8
+#EXTINF:-1 tvg-name="Lubimoe HD" group-title="Кино",Любимое кино
 
-#EXTINF:-1 group-title="Кино",Любимое кино
+#EXTINF:-1 tvg-name="HD Nash Kinoroman" group-title="Кино",Душевное
 
-#EXTINF:-1 group-title="Кино",Душевное
+#EXTINF:-1 tvg-name="Start Air" group-title="Кино",Start Air HD
 
-#EXTINF:-1 group-title="Кино",Start Air HD
-
-#EXTINF:-1 group-title="Кино",Start World
+#EXTINF:-1 tvg-name="Start World" group-title="Кино",Start World
 
 #EXTINF:-1 group-title="Кино",НСТ
 http://vod.tuva.ru/nst/index.m3u8
@@ -324,9 +323,8 @@ https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
 https://flussonic.mkpnet.ru/tv-c90a71c34cc779ac/video.m3u8
 #http://vod.tuva.ru/rusroman/index.m3u8
 #EXTINF:-1 group-title="Кино",Мир сериала
-
-#EXTINF:-1 group-title="Кино",Наш Кинопоказ
-http://46.53.200.153:7777/play/SRT_Nash_kinopokaz/index.m3u8
+http://s2.00x00.es/10146/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="Nash kinopokaz HD" group-title="Кино",Наш Кинопоказ
 
 #EXTINF:-1 group-title="Кино",Viju TV1000 HD
 https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
@@ -335,7 +333,7 @@ https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
 #EXTINF:-1 group-title="Кино",Viju TV1000 Action HD
 https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
 #EXTINF:-1 group-title="Кино",Viju TV1000 Novella HD
-http://46.53.200.153:7777/play/VIJU_TV_1000_novella/index.m3u8
+
 #EXTINF:-1 group-title="Кино",Viju TV1000 Romantica HD
 http://46.53.200.153:7777/play/Viju_Drama/index.m3u8
 #EXTINF:-1 group-title="Кино",Viju+ Comedy HD
@@ -345,7 +343,6 @@ https://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
 #EXTINF:-1 group-title="Кино",Viju+ Premiere HD
 https://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
 #EXTINF:-1 tvg-name="Viju+ Serial" group-title="Кино",Viju+ Serial
-http://46.53.200.153:7777/play/Viju_Serial_HD/index.m3u8
 
 #EXTINF:-1 group-title="Кино",Amedia Hit HD
 http://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
@@ -371,7 +368,7 @@ https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=2b
 #EXTINF:-1 group-title="Кино",Кино ТВ
 http://vod.tuva.ru/kinotv/index.m3u8
 #EXTINF:-1 group-title="Кино",Cinema
-
+http://85.117.61.97:8000/play/a01a/index.m3u8
 #EXTINF:-1 group-title="Кино",HOLLYWOOD
 #EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
 
@@ -386,7 +383,6 @@ http://185.46.16.239:8000/Yevrokino
 #EXTINF:-1 group-title="Кино",Кинопоказ
 
 #EXTINF:-1 group-title="Кино",Иллюзион+
-
 
 #EXTINF:-1 group-title="Кино",Scream HD
 http://88.218.242.237:8001/Scream_HD
@@ -432,10 +428,6 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=VHSka_HD.m3u8&se
 #EXTINF:-1 tvg-name="VHS Serial HD" group-title="Кино",VHS-ка Сериал HD
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=VHS_Serial_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NjgwNjQ5MCwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk2MjAxNjkwLCJzZXNzaW9uX2lkIjoiNDUxMWFlY2NjNzE3N2Q0NjcxM2IwNTIxMjUwNTQwYzUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.IFny0UL856dN76tjbxjQQQqRPXnED44oFzsuy4CXSL0
 
-#EXTINF:-1 tvg-logo="http://tvoetv.space/tvoetv.png" tvg-id="tvoetv" group-title="Развлечения",Твоё ТВ HD
-https://tvoetv.space/tvoetv/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/85hJM1pk/Tvoe-TV-Umor.png" tvg-id="tvoetv-humor" group-title="Развлечения",Твоё ТВ HD Юмор
-https://tvoetv.space/tvoetv_humor/index.m3u8
 #EXTINF:-1 tvg-name="Kinozal 1" group-title="Кинозалы",Шерлок Холмс и доктор Ватсон
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Kinozal_1.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NjgwNjQ5MCwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk2MjAxNjkwLCJzZXNzaW9uX2lkIjoiNDUxMWFlY2NjNzE3N2Q0NjcxM2IwNTIxMjUwNTQwYzUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.IFny0UL856dN76tjbxjQQQqRPXnED44oFzsuy4CXSL0
 #EXTINF:-1 tvg-name="Kinozal 2" group-title="Кинозалы",Постучись в мою дверь
@@ -558,6 +550,11 @@ https://cityeden.catcast.tv/content/46421/index.m3u8
 https://cityeden.catcast.tv/content/46209/index.m3u8
 #EXTINF:-1 group-title="Кинозалы",City Eden TV
 https://cityeden.catcast.tv/content/34246/index.m3u8
+
+#EXTINF:-1 tvg-logo="http://tvoetv.space/tvoetv.png" tvg-id="tvoetv" group-title="Развлечения",Твоё ТВ HD
+https://tvoetv.space/tvoetv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/85hJM1pk/Tvoe-TV-Umor.png" tvg-id="tvoetv-humor" group-title="Развлечения",Твоё ТВ HD Юмор
+https://tvoetv.space/tvoetv_humor/index.m3u8
 
 #EXTINF:-1 group-title="Кинозалы",Ушадрутюн 6
 http://timeshift.arpinet.am/255/tracks-v1a1/mono.ts.m3u8
@@ -788,13 +785,10 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_7/variant.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 https://live.jtx-online.ru/memfs/e30ea533-4abf-4a88-91bc-73744ecfd06f.m3u8
 #EXTINF:-1 group-title="Детские",В гостях у сказки HD
-#EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
 
 #EXTINF:-1 group-title="Детские",КАПИТАН ФАНТАСТИКА
-#EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
 
 #EXTINF:-1 group-title="Детские",Рыжий
-#EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
 
 #EXTINF:-1 group-title="Детские",Tiji
 #EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
