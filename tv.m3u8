@@ -78,7 +78,7 @@ https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8
 #EXTINF:-1 group-title="Информационные",360.RU НОВОСТИ HD
 https://bl.rutube.ru/livestream/d14fcf59cb7d07a26c48ebc8c6565f44/index.m3u8?s=v9538LQrJK0GAqtHVgBbqw&e=2066519838&scheme=https
 #EXTINF:-1 group-title="Информационные",Euronews
-
+http://217.113.25.19:6333/play/a03z/index.m3u8
 #EXTINF:-1 group-title="Информационные",France 24
 http://85.117.37.43/france24/index.m3u8
 #EXTINF:-1 group-title="Информационные",BBC
@@ -553,12 +553,17 @@ https://cityeden.catcast.tv/content/46209/index.m3u8
 #EXTINF:-1 group-title="Кинозалы",City Eden TV
 https://cityeden.catcast.tv/content/34246/index.m3u8
 
+#EXTINF:-1 group-title="Кинозалы",ANTENNA Ретро
+https://cdn.rostelekom-cdn.sbs/live/WLKr_7gbwKP3t_7j.m3u8
+#EXTINF:-1 group-title="Кинозалы",ANTENNA Ретро-Фантастика
+https://cdn.rostelekom-cdn.sbs/live/LGIMx9sPoTKpr9zm.m3u8
+
 #EXTINF:-1 tvg-logo="http://tvoetv.space/tvoetv.png" tvg-id="tvoetv" group-title="Развлечения",Твоё ТВ HD
 https://tvoetv.space/tvoetv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/85hJM1pk/Tvoe-TV-Umor.png" tvg-id="tvoetv-humor" group-title="Развлечения",Твоё ТВ HD Юмор
 https://tvoetv.space/tvoetv_humor/index.m3u8
 
-#EXTINF:-1 group-title="Кинозалы",Ушадрутюн 6
+#EXTINF:-1 group-title="Кинозалы",Armenia Premium 6
 http://timeshift.arpinet.am/255/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Кинозалы",iTc
 http://timeshift.arpinet.am/237/tracks-v1a1/mono.ts.m3u8
@@ -931,8 +936,7 @@ https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=e3
 #EXTINF:-1 group-title="Развлечения",Усадьба
 
 #EXTINF:-1 group-title="Развлечения",Бобёр
-
-#https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
+http://217.113.25.19:6333/play/a022/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Оружие
 http://45.11.139.43:8555/orujie/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Арсенал HD
@@ -945,16 +949,16 @@ https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=Km
 #EXTINF:-1 group-title="Развлечения",Диалоги о рыбалке
 
 #EXTINF:-1 group-title="Развлечения",Дикая Охота
-
+http://217.113.25.19:6333/play/a03x/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Дикая Рыбалка
-
+http://217.113.25.19:6333/play/a03w/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Дикий
 
 #EXTINF:-1 group-title="Развлечения",Кто Куда
 
 #EXTINF:-1 tvg-name="MyStihiya" group-title="Развлечения",Моя стихия
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=MyStihiya.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NzA3NjY0NiwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NDcxODQ2LCJzZXNzaW9uX2lkIjoiMzQ1MmM3MWNjYmU1ZGI1ZTA0NWUzYTZhOWU2NGEwNzQiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.haoC4tNCbZuiT5gAf6kc2SKPkE6Be8aR_59egkyN2W0
-#EXTINF:-1 group-title="Развлечения",В мире животных
+#EXTINF:-1 tvg-name="HD Anim Fam" group-title="Развлечения",В мире животных
 
 #EXTINF:-1 group-title="Развлечения",Аква ТВ
 http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
@@ -1140,7 +1144,7 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Volleyball_HD.m3
 #EXTINF:-1 group-title="Спорт",KHL Prime
 https://flussonic.mkpnet.ru/tv-e3d23fc7511b5fcd/video.m3u8
 #EXTINF:-1 group-title="Спорт",KHL
-
+https://flussonic.mkpnet.ru/tv-e3d23fc7511b5fcd/video.m3u8
 #EXTINF:-1 group-title="Спорт",Setanta Sports 1
 
 #EXTINF:-1 group-title="Спорт",Setanta Sports 2
