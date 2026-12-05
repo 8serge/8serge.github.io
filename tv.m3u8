@@ -300,7 +300,7 @@ http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино",Киносемья
 http://185.121.1.163:8083/Kinosemya/index.m3u8
 #EXTINF:-1 group-title="Кино",Киносерия
-
+http://s2.00x00.es/10142/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Кино",Наше новое кино
 http://185.46.16.239:8000/Nickelodeon
 #EXTINF:-1 group-title="Кино",Комедия
@@ -326,6 +326,8 @@ https://flussonic.mkpnet.ru/tv-c90a71c34cc779ac/video.m3u8
 http://s2.00x00.es/10146/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Nash kinopokaz HD" group-title="Кино",Наш Кинопоказ
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Nash_kinopokaz_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NzA3NjY0NiwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NDcxODQ2LCJzZXNzaW9uX2lkIjoiMzQ1MmM3MWNjYmU1ZGI1ZTA0NWUzYTZhOWU2NGEwNzQiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.haoC4tNCbZuiT5gAf6kc2SKPkE6Be8aR_59egkyN2W0
+#EXTINF:-1 tvg-name="Kinopokaz HD" group-title="Кино",Кинопоказ
+
 #EXTINF:-1 group-title="Кино",Viju TV1000 HD
 https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
 #EXTINF:-1 group-title="Кино",Viju TV1000 Русское HD
@@ -349,7 +351,7 @@ http://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
 #EXTINF:-1 group-title="Кино",Amedia Premium HD
 
 #EXTINF:-1 group-title="Кино",Amedia 1
-
+http://217.113.25.19:6333/play/a034/index.m3u8
 #EXTINF:-1 group-title="Кино",Amedia 2
 http://flussonic.mkpnet.ru/tv-cad19a32f4a82824/video.m3u8
 
@@ -370,18 +372,14 @@ http://vod.tuva.ru/kinotv/index.m3u8
 #EXTINF:-1 group-title="Кино",Cinema
 http://85.117.61.97:8000/play/a01a/index.m3u8
 #EXTINF:-1 group-title="Кино",HOLLYWOOD
-#EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
-
-#http://dmi3y-tv.online/hls/CH_HOLLYWOOD.m3u8
+http://212.42.102.51:802/play/hollywood
 #EXTINF:-1 group-title="Кино",Bollywood HD
-
+http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 group-title="Кино",TV-21M
 
 #EXTINF:-1 group-title="Кино",Еврокино
 http://185.46.16.239:8000/Yevrokino
 #http://vod.tuva.ru/eurokino/index.m3u8
-#EXTINF:-1 group-title="Кино",Кинопоказ
-
 #EXTINF:-1 group-title="Кино",Иллюзион+
 http://217.113.25.19:6333/play/a01t/index.m3u8
 #EXTINF:-1 group-title="Кино",Scream HD
@@ -557,7 +555,6 @@ https://cityeden.catcast.tv/content/34246/index.m3u8
 https://cdn.rostelekom-cdn.sbs/live/WLKr_7gbwKP3t_7j.m3u8
 #EXTINF:-1 group-title="Кинозалы",ANTENNA Ретро-Фантастика
 https://cdn.rostelekom-cdn.sbs/live/LGIMx9sPoTKpr9zm.m3u8
-
 #EXTINF:-1 tvg-logo="http://tvoetv.space/tvoetv.png" tvg-id="tvoetv" group-title="Развлечения",Твоё ТВ HD
 https://tvoetv.space/tvoetv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/85hJM1pk/Tvoe-TV-Umor.png" tvg-id="tvoetv-humor" group-title="Развлечения",Твоё ТВ HD Юмор
@@ -818,7 +815,7 @@ https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=hM
 #EXTINF:-1 group-title="Детские",Cartoon Classics
 http://88.218.242.237:8001/Cartoon_Classics
 #EXTINF:-1 group-title="Детские",Baby time
-
+http://217.113.25.19:6333/play/a04a/index.m3u8
 #EXTINF:-1 tvg-name="russian ship HD" group-title="Детские",Плюс/Минус 16
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=russian_ship_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NzA3NjY0NiwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NDcxODQ2LCJzZXNzaW9uX2lkIjoiMzQ1MmM3MWNjYmU1ZGI1ZTA0NWUzYTZhOWU2NGEwNzQiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.haoC4tNCbZuiT5gAf6kc2SKPkE6Be8aR_59egkyN2W0
 
@@ -939,7 +936,7 @@ https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=e3
 http://217.113.25.19:6333/play/a022/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Оружие
 http://45.11.139.43:8555/orujie/index.m3u8
-#EXTINF:-1 group-title="Развлечения",Арсенал HD
+#EXTINF:-1 tvg-name="Arsenal HD" group-title="Развлечения",Арсенал HD
 
 #EXTINF:-1 group-title="Развлечения",Охотник и рыболов
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
@@ -1023,9 +1020,9 @@ https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=2E
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Nauchpop_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NzA3NjY0NiwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NDcxODQ2LCJzZXNzaW9uX2lkIjoiMzQ1MmM3MWNjYmU1ZGI1ZTA0NWUzYTZhOWU2NGEwNzQiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.haoC4tNCbZuiT5gAf6kc2SKPkE6Be8aR_59egkyN2W0
 #EXTINF:-1 tvg-name="OCEAN TV" group-title="Развлечения",Океан HD
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=OCEAN_TV.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NzA3NjY0NiwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NDcxODQ2LCJzZXNzaW9uX2lkIjoiMzQ1MmM3MWNjYmU1ZGI1ZTA0NWUzYTZhOWU2NGEwNzQiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.haoC4tNCbZuiT5gAf6kc2SKPkE6Be8aR_59egkyN2W0
-#EXTINF:-1 group-title="Развлечения",Первый Космический HD
+#EXTINF:-1 tvg-name="HD Eureka" group-title="Развлечения",Первый Космический HD
 
-#EXTINF:-1 group-title="Развлечения",Время
+#EXTINF:-1 tvg-name="Vremya" group-title="Развлечения",Время
 
 #EXTINF:-1 group-title="Развлечения",История
 
@@ -1099,7 +1096,7 @@ http://185.46.16.239:8000/Match_Nash_Sport
 #EXTINF:-1 group-title="Спорт",Матч! Арена
 https://flussonic.mkpnet.ru/tv-9dda1dd9d740a9a4/video.m3u8
 #EXTINF:-1 group-title="Спорт",Матч! Боец
-http://31.210.208.171:8080/match_boec/index.m3u8?token=+W2MSER
+http://91.205.196.7:8000/play/a02s
 #EXTINF:-1 group-title="Спорт",Матч! Планета
 
 #EXTINF:-1 group-title="Спорт",Матч Премьер
@@ -1124,7 +1121,7 @@ http://31.148.5.241/Eurosport_2_HD/index.m3u8
 #EXTINF:-1 group-title="Спорт",Бокс ТВ
 http://185.46.16.239:8000/Eurosport_1
 #EXTINF:-1 group-title="Спорт",Старт
-http://31.210.208.171:8080/start/index.m3u8?token=+W2MSER
+
 #EXTINF:-1 group-title="Спорт",Старт Триумф
 #EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
 http://dmi3y-tv.online/hls/CH_START_TRIUMFHD720.m3u8
