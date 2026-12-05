@@ -392,12 +392,14 @@ http://88.218.242.237:8001/Romance_HD
 http://88.218.242.237:8001/Suspense_HD
 #EXTINF:-1 group-title="Кино",plan_B HD
 
-#EXTINF:-1 group-title="Кино",Дорама
+#EXTINF:-1 tvg-name="Dorama" group-title="Кино",Дорама
 
 #EXTINF:-1 tvg-name="Kinojam 1" group-title="Кино",KinoJam 1
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Kinojam_1.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NjgwNjQ5MCwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk2MjAxNjkwLCJzZXNzaW9uX2lkIjoiNDUxMWFlY2NjNzE3N2Q0NjcxM2IwNTIxMjUwNTQwYzUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.IFny0UL856dN76tjbxjQQQqRPXnED44oFzsuy4CXSL0
 #EXTINF:-1 tvg-name="Kinojam 2" group-title="Кино",KinoJam 2
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Kinojam_2.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NjgwNjQ5MCwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk2MjAxNjkwLCJzZXNzaW9uX2lkIjoiNDUxMWFlY2NjNzE3N2Q0NjcxM2IwNTIxMjUwNTQwYzUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.IFny0UL856dN76tjbxjQQQqRPXnED44oFzsuy4CXSL0
+#EXTINF:-1 tvg-name="Nashe Nasledie HD" group-title="Кино",KinoJam 3
+
 #EXTINF:-1 tvg-name="FamilyJam" group-title="Кино",FamilyJam HD
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=FamilyJam.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NjgwNjQ5MCwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk2MjAxNjkwLCJzZXNzaW9uX2lkIjoiNDUxMWFlY2NjNzE3N2Q0NjcxM2IwNTIxMjUwNTQwYzUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.IFny0UL856dN76tjbxjQQQqRPXnED44oFzsuy4CXSL0
 #EXTINF:-1 tvg-name="DetectiveJam" group-title="Кино",DetectiveJam
@@ -784,11 +786,11 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_7/variant.m3u8
 #EXTINF:-1 group-title="Детские",JTX Online
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 https://live.jtx-online.ru/memfs/e30ea533-4abf-4a88-91bc-73744ecfd06f.m3u8
-#EXTINF:-1 group-title="Детские",В гостях у сказки HD
+#EXTINF:-1 tvg-name="V gostyakh u skazki" group-title="Детские",В гостях у сказки HD
 
 #EXTINF:-1 group-title="Детские",КАПИТАН ФАНТАСТИКА
 
-#EXTINF:-1 group-title="Детские",Рыжий
+#EXTINF:-1 tvg-name="Ryzhiy" group-title="Детские",Рыжий
 
 #EXTINF:-1 group-title="Детские",Tiji
 #EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
@@ -802,7 +804,7 @@ https://venera.movify.tv/MamontRu/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Детские",Пингвин
 https://venera.movify.tv/PingvinRu/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Детские",О!
+#EXTINF:-1 tvg-name="O" group-title="Детские",О!
 
 #EXTINF:-1 group-title="Детские",Маша и Медведь
 https://rpn3.bozztv.com/dvrfl07/ushba79/tracks-v1a1/mono.ts.m3u8
@@ -825,7 +827,7 @@ http://timeshift.arpinet.am/171/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-name="Nick Jr." group-title="Детские",Nick Jr.
 
-#EXTINF:-1 tvg-name="Мультиландия" group-title="Детские",Мультиландия
+#EXTINF:-1 tvg-name="Multilandiya" group-title="Детские",Мультиландия
 
 #EXTINF:-1 tvg-name="Советские мультфильмы" group-title="Детские",Советские мультфильмы
 
