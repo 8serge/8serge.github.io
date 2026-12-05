@@ -383,7 +383,7 @@ http://185.46.16.239:8000/Yevrokino
 #EXTINF:-1 group-title="Кино",Кинопоказ
 
 #EXTINF:-1 group-title="Кино",Иллюзион+
-
+http://217.113.25.19:6333/play/a01t/index.m3u8
 #EXTINF:-1 group-title="Кино",Scream HD
 http://88.218.242.237:8001/Scream_HD
 #EXTINF:-1 group-title="Кино",Vesna
@@ -996,11 +996,13 @@ http://88.218.242.237:8001/The_Explorers_HD
 #EXTINF:-1 tvg-name="History 2 HD" group-title="Развлечения",History 2 HD
 
 #EXTINF:-1 tvg-name="Точка. РФ" group-title="Развлечения",Точка. РФ
-
+http://217.113.25.19:6333/play/a00x/index.m3u8
 #EXTINF:-1 tvg-name="Техно 24" group-title="Развлечения",Техно 24
-
+http://217.113.25.19:6333/play/a01b/index.m3u8
 #EXTINF:-1 tvg-name="TravelplusAdventure HD" group-title="Развлечения",Travel+Adventure HD
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=TravelplusAdventure_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NzA3NjY0NiwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NDcxODQ2LCJzZXNzaW9uX2lkIjoiMzQ1MmM3MWNjYmU1ZGI1ZTA0NWUzYTZhOWU2NGEwNzQiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.haoC4tNCbZuiT5gAf6kc2SKPkE6Be8aR_59egkyN2W0
+#EXTINF:-1 group-title="Развлечения",Food Network
+
 #EXTINF:-1 group-title="Развлечения",Большая Азия
 https://flussonic.mkpnet.ru/tv-d5d21f78cdf69c47/video.m3u8
 #EXTINF:-1 group-title="Развлечения",Загородная жизнь
@@ -1081,7 +1083,7 @@ https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8
 #EXTINF:-1 group-title="Развлечения",Big planet
 
 #EXTINF:-1 group-title="Развлечения",Точка отрыва
-
+http://217.113.25.19:6333/play/a01w/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Здоровое ТВ
 
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/englishclub.png" group-title="Развлечения",English Club TV
