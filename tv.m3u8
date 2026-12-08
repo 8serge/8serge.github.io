@@ -323,7 +323,7 @@ https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
 https://flussonic.mkpnet.ru/tv-c90a71c34cc779ac/video.m3u8
 #http://vod.tuva.ru/rusroman/index.m3u8
 #EXTINF:-1 group-title="Кино",Мир сериала
-http://s2.00x00.es/10146/index.m3u8?token=0C0BB8C458E3
+
 #EXTINF:-1 tvg-name="Nash kinopokaz HD" group-title="Кино",Наш Кинопоказ
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Nash_kinopokaz_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NzA3NjY0NiwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NDcxODQ2LCJzZXNzaW9uX2lkIjoiMzQ1MmM3MWNjYmU1ZGI1ZTA0NWUzYTZhOWU2NGEwNzQiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.haoC4tNCbZuiT5gAf6kc2SKPkE6Be8aR_59egkyN2W0
 #EXTINF:-1 tvg-name="Kinopokaz HD" group-title="Кино",Кинопоказ
@@ -1042,9 +1042,9 @@ http://91.205.196.7:8000/play/a02s
 #EXTINF:-1 group-title="Спорт",Матч Премьер
 https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
 #EXTINF:-1 group-title="Спорт",Матч! Футбол 1
-http://31.148.5.241/Match_Football_1_HD/index.m3u8
+http://91.205.196.7:8000/play/a02z
 #EXTINF:-1 group-title="Спорт",Матч! Футбол 2
-http://31.148.5.241/Match_Football_2_HD/index.m3u8
+http://91.205.196.7:8000/play/a030
 #EXTINF:-1 group-title="Спорт",Матч! Футбол 3
 http://185.57.68.33/110/mpegts
 #http://timeshift.arpinet.am/110/tracks-v1a1/mono.ts.m3u8
@@ -1053,11 +1053,11 @@ http://185.57.68.33/110/mpegts
 #EXTINF:-1 group-title="Спорт",Okko Спорт. Прайм HD
 http://185.221.213.254:8080/Okko/tracks-v1a1/index.m3u8
 #EXTINF:-1 group-title="Спорт",Eurosport 1 HD
-http://31.148.5.241/Eurosport_1_HD/index.m3u8
+http://91.205.196.7:8000/play/a02v
 #EXTINF:-1 group-title="Спорт",Eurosport 2 HD
-http://31.148.5.241/Eurosport_2_HD/index.m3u8
+http://91.205.196.7:8000/play/a02w
 #EXTINF:-1 group-title="Спорт",Viju+ Sport
-
+http://91.205.196.7:8000/play/a02y
 #EXTINF:-1 group-title="Спорт",Бокс ТВ
 http://185.46.16.239:8000/Eurosport_1
 #EXTINF:-1 group-title="Спорт",Старт
@@ -1120,6 +1120,8 @@ https://bl.rutube.ru/livestream/afc3073ec3efc6cb70c88ce6acaf4344/index.m3u8?s=2H
 https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=37y9YpgtoR2A8T5Ww9YIiQ&e=2093197212&scheme=https
 #EXTINF:-1 group-title="Спорт",Real Madrid TV
 https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
+#EXTINF:-1,5Sport4K
+http://62.60.152.164:8000/play/a003/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/magic-tv-bg.png" group-title="Музыка",MAGIC
 #EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
