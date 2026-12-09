@@ -323,7 +323,7 @@ http://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1 group-title="Кино",Русский бестселлер
 
 #EXTINF:-1 group-title="Кино",Русский детектив
-
+http://185.229.235.30:8005/udp/225.15.3.205:2345
 #EXTINF:-1 group-title="Кино",Русский роман
 http://vod.tuva.ru/rusroman/index.m3u8
 #EXTINF:-1 group-title="Кино",Мир сериала
@@ -526,15 +526,6 @@ http://timeshift.arpinet.am/237/tracks-v1a1/mono.ts.m3u8
 http://kinowalk.hopto.org/milah_live
 #EXTINF:-1 group-title="Кинозалы",Дикарка
 http://kinowalk.hopto.org/dikarka_live
-#EXTINF:-1 group-title="Кинозалы",Киножелезо
-https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=gMBYxSllxsSYVvLG71o4eg&e=2066519765&scheme=https
-#EXTINF:-1 group-title="Кинозалы",Кинолаффка
-https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=2ANj0RhjI1hrAkz7Jd83ZQ&e=2069068452&scheme=https
-#EXTINF:-1 group-title="Кинозалы",Детективы КД
-https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=wbVW8VM26OpdW5kxFYEmSQ&e=2069694293&scheme=https
-#EXTINF:-1 group-title="Кинозалы",Кино и Жизнь
-https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=8zEp8CoHlUujIbs_ac3I5g&e=2070281160&scheme=https
-
 #EXTINF:-1 group-title="Кинозалы",Kinowalk_tv
 https://kinowalk.hopto.org/kinowalk_live
 #EXTINF:-1 group-title="Кинозалы",ПАРАНОРМАЛЬНЫЙ АРХИВ
@@ -637,7 +628,20 @@ http://kinowalk.hopto.org/vb-all-in-one_live
 http://kinowalk.hopto.org/movietoper_live
 #EXTINF:-1 group-title="Кинозалы",FilmOFF HD
 https://ab2262fdd9c5.eu-central-1.playback.live-video.net/api/video/v1/eu-central-1.061051251131.channel.3OKSM82OFkLh.m3u8
-
+#EXTINF:-1 group-title="Кинозалы",RE_BOOT
+http://kinowalk.hopto.org/re_boot_live
+#EXTINF:-1 group-title="Кинозалы",VHS Кино
+http://kinowalk.hopto.org/and7610_live
+#EXTINF:-1 group-title="Кинозалы",VHS Forever
+http://kinowalk.hopto.org/vhs-forever_live
+#EXTINF:-1 group-title="Кинозалы",Мы из 90-х
+http://kinowalk.hopto.org/miiz90x_live
+#EXTINF:-1 group-title="Кинозалы",Видеокассета VHS
+http://kinowalk.hopto.org/vhs90e_live
+#EXTINF:-1 group-title="Кинозалы",Эра VHS
+http://kinowalk.hopto.org/vhs90s_live
+#EXTINF:-1 group-title="Кинозалы",VHS Store
+http://kinowalk.hopto.org/channel36774366_live
 #EXTINF:-1 group-title="Кинозалы",КиноБар
 rtmp://vkvsd79.okcdn.ru/playback/11865043512184?stkn=iP9X2jyo6Zr-w_LUZKkXvBaBp3-lOX9JjFgyOpcPnbsjorW-MN9cBeUsyuGVMWt0uqYPqhnhKxwK&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 #EXTINF:-1 group-title="Кинозалы",FantasticMistyc
@@ -655,20 +659,14 @@ rtmp://vkvsd243.okcdn.ru/playback/10472252320626?stkn=vjSgQTBCvo-PV2KkzjQWix-AgQ
 #EXTINF:-1 group-title="Кинозалы",ZSMEDIA
 rtmp://vkvsd251.okcdn.ru/playback/3193011317595?stkn=W9XLVL6g8_mjPFdboe8diHBt2f8QhTG-ACCM0hfYdhbiAMlXT-4FSgUAo6r7xkePFP-OEOkxPqY&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:-1 group-title="Кинозалы",RE_BOOT
-http://kinowalk.hopto.org/re_boot_live
-#EXTINF:-1 group-title="Кинозалы",VHS Кино
-http://kinowalk.hopto.org/and7610_live
-#EXTINF:-1 group-title="Кинозалы",VHS Forever
-http://kinowalk.hopto.org/vhs-forever_live
-#EXTINF:-1 group-title="Кинозалы",Мы из 90-х
-http://kinowalk.hopto.org/miiz90x_live
-#EXTINF:-1 group-title="Кинозалы",Видеокассета VHS
-http://kinowalk.hopto.org/vhs90e_live
-#EXTINF:-1 group-title="Кинозалы",Эра VHS
-http://kinowalk.hopto.org/vhs90s_live
-#EXTINF:-1 group-title="Кинозалы",VHS Store
-http://kinowalk.hopto.org/channel36774366_live
+#EXTINF:-1 group-title="Кинозалы",Киножелезо
+https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=gMBYxSllxsSYVvLG71o4eg&e=2066519765&scheme=https
+#EXTINF:-1 group-title="Кинозалы",Кинолаффка
+https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=2ANj0RhjI1hrAkz7Jd83ZQ&e=2069068452&scheme=https
+#EXTINF:-1 group-title="Кинозалы",Детективы КД
+https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=wbVW8VM26OpdW5kxFYEmSQ&e=2069694293&scheme=https
+#EXTINF:-1 group-title="Кинозалы",Кино и Жизнь
+https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=8zEp8CoHlUujIbs_ac3I5g&e=2070281160&scheme=https
 #EXTINF:-1 group-title="Кинозалы",Турецкие фильмы
 https://bl.rutube.ru/livestream/2814e12b4ef6c528967736441c2e2803/index.m3u8?s=UMFC73i7vgEvxzWMm-32Yg&e=2093171762&scheme=https
 #EXTINF:-1 group-title="Кинозалы",Латиноамериканские фильмы
