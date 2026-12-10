@@ -321,13 +321,13 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Start_World.m3u8
 #EXTINF:-1 group-title="Кино",НСТ
 http://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1 group-title="Кино",Русский бестселлер
-
+http://176.113.48.221:8986/44
 #EXTINF:-1 group-title="Кино",Русский детектив
 http://185.229.235.30:8005/udp/225.15.3.205:2345
 #EXTINF:-1 group-title="Кино",Русский роман
 http://vod.tuva.ru/rusroman/index.m3u8
 #EXTINF:-1 group-title="Кино",Мир сериала
-
+http://85.117.61.84/mirseriala/index.m3u8
 #EXTINF:-1 tvg-name="Nash kinopokaz HD" group-title="Кино",Наш Кинопоказ
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Nash_kinopokaz_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NzMzNTk2NywiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NzMxMTY3LCJzZXNzaW9uX2lkIjoiY2FjNzJiNWIxNmIwZWEzM2JjOThiYjU5YjVhNDM4NDUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.2kIKnlbKycvjEMsF9hRKL2-qg0yxeQPzTKVojpwBB0Y
 #EXTINF:-1 tvg-name="Kinopokaz HD" group-title="Кино",Кинопоказ
@@ -343,13 +343,13 @@ http://185.121.1.163:8083/TV1000/index.m3u8
 #EXTINF:-1 group-title="Кино",Viju TV1000 Romantica HD
 
 #EXTINF:-1 group-title="Кино",Viju+ Comedy HD
-
+http://185.46.16.239:8000/VIP_Comedy
 #EXTINF:-1 group-title="Кино",Viju+ Megahit HD
-
+http://185.46.16.239:8000/VIP_Megahit
 #EXTINF:-1 group-title="Кино",Viju+ Premiere HD
-
+http://185.46.16.239:8000/VIP_Premiere
 #EXTINF:-1 tvg-name="Viju+ Serial" group-title="Кино",Viju+ Serial
-
+http://176.113.48.221:8986/68
 #EXTINF:-1 group-title="Кино",Amedia Hit HD
 
 #EXTINF:-1 group-title="Кино",Amedia Premium HD
@@ -357,7 +357,7 @@ http://185.121.1.163:8083/TV1000/index.m3u8
 #EXTINF:-1 group-title="Кино",Amedia 1
 http://217.113.25.19:6333/play/a034/index.m3u8
 #EXTINF:-1 group-title="Кино",Amedia 2
-
+http://85.117.61.84/amedia2/index.m3u8
 #EXTINF:-1 tvg-name="FX" group-title="Кино",FX
 https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=n83WTAfn8P8cq1tASjq2sw&e=2095420669&scheme=https
 #EXTINF:-1 tvg-name="FX Life" group-title="Кино",FX Life
@@ -378,8 +378,8 @@ http://85.117.61.97:8000/play/a01a/index.m3u8
 http://212.42.102.51:802/play/hollywood
 #EXTINF:-1 group-title="Кино",Bollywood HD
 http://185.121.1.163:8083/Bollywood/index.m3u8
-#EXTINF:-1 group-title="Кино",TV-21M
-
+#EXTINF:-1 group-title="Кино",ТВ 21
+http://85.117.61.84/tv21/index.m3u8
 #EXTINF:-1 group-title="Кино",Еврокино
 http://185.46.16.239:8000/Yevrokino
 #http://vod.tuva.ru/eurokino/index.m3u8
@@ -865,7 +865,7 @@ rtmp://vkvsd79.okcdn.ru/playback/15605286185795?stkn=i0kgeALzpw-5qtWyIuA64C5ZUry
 #EXTINF:-1 group-title="Развлечения",Загородный
 https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=e3gd8zlogu4ybvafQost4g&e=2070450932&scheme=https
 #EXTINF:-1 group-title="Развлечения",Усадьба
-
+http://176.113.48.221:8986/188
 #EXTINF:-1 group-title="Развлечения",Бобёр
 http://217.113.25.19:6333/play/a022/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Оружие
@@ -876,7 +876,7 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Arsenal_HD.m3u8&
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
 https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=Kmb5U8Od5In6YypbGhahIg&e=2068506936&scheme=https
 #EXTINF:-1 group-title="Развлечения",Охота и рыбалка
-
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Диалоги о рыбалке
 
 #EXTINF:-1 group-title="Развлечения",Дикая Охота
@@ -919,7 +919,7 @@ http://217.113.25.19:6333/play/a00w/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Viju History
 http://176.113.48.221:8986/40
 #EXTINF:-1 group-title="Развлечения",Viju Nature
-
+http://176.113.48.221:8986/59
 #EXTINF:-1 group-title="Развлечения",Viju Planet
 http://176.113.48.221:8986/98
 #EXTINF:-1 tvg-name="The Explorers" group-title="Развлечения",The Explorers
@@ -971,7 +971,6 @@ http://185.23.80.23:8080/NANO_HD/index.m3u8
 #EXTINF:-1 group-title="Развлечения" tvg-logo="https://iptvx.one/picons/xo4u-vsio-znat.png",Хочу Всё Знать HD
 http://stitch.teletarget.ru/vintera/hochuvseznat/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Инсайт ТВ UHD
-#EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
 
 #EXTINF:-1 tvg-name="HD Teletr" group-title="Развлечения",Приключения HD
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=HD_Teletr.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NzMzNTk2NywiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NzMxMTY3LCJzZXNzaW9uX2lkIjoiY2FjNzJiNWIxNmIwZWEzM2JjOThiYjU5YjVhNDM4NDUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.2kIKnlbKycvjEMsF9hRKL2-qg0yxeQPzTKVojpwBB0Y
@@ -979,7 +978,7 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=HD_Teletr.m3u8&s
 http://178.124.153.123:44400/rtg
 #http://176.113.48.221:8986/104
 #EXTINF:-1 group-title="Развлечения",Авто 24
-
+http://185.121.1.163:8083/Avto24/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Авто Плюс
 http://185.161.224.211/dash/Avto_Plus_SDngbg23480d.ism/playlist.mpd
 #EXTINF:-1 group-title="Развлечения",Драйв
@@ -1014,7 +1013,7 @@ https://bl.rutube.ru/livestream/45b30eef1b89857182b03db2c25631d9/index.m3u8?s=wY
 #EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
 https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8
 #EXTINF:-1 group-title="Развлечения",Big planet
-
+http://176.113.48.221:8986/87
 #EXTINF:-1 group-title="Развлечения",Точка отрыва
 http://217.113.25.19:6333/play/a01w/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Здоровое ТВ
@@ -1022,21 +1021,21 @@ http://217.113.25.19:6333/play/a01w/index.m3u8
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/englishclub.png" group-title="Развлечения",English Club TV
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 
-#EXTINF:-1 group-title="Спорт",Матч HD
+#EXTINF:-1 group-title="Спорт",Матч! HD
 https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=0TE_j0StNrZ8H2XrqyCxHA&e=2092679412&scheme=https
 #EXTINF:-1 group-title="Спорт",Матч! Игра
-
+http://212.42.102.51:802/play/match_igra_hls
 #EXTINF:-1 group-title="Спорт",Матч! СТРАНА
 http://185.46.16.239:8000/Match_Nash_Sport
-
 #EXTINF:-1 group-title="Спорт",Матч! Арена
-
+http://212.42.102.51:802/play/match_arena_hls
 #EXTINF:-1 group-title="Спорт",Матч! Боец
-http://91.205.196.7:8000/play/a02s
+http://212.42.102.51:802/play/match_boetz_hls
+#http://91.205.196.7:8000/play/a02s
 #EXTINF:-1 group-title="Спорт",Матч! Планета
-
+http://91.205.196.7:8000/play/a02u
 #EXTINF:-1 group-title="Спорт",Матч Премьер
-
+http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 group-title="Спорт",Матч! Футбол 1
 http://91.205.196.7:8000/play/a02z
 #EXTINF:-1 group-title="Спорт",Матч! Футбол 2
