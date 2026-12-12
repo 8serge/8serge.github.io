@@ -1026,14 +1026,16 @@ https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=0T
 #EXTINF:-1 group-title="Спорт",Матч! Игра
 http://212.42.102.51:802/play/match_igra_hls
 #EXTINF:-1 group-title="Спорт",Матч! СТРАНА
-http://185.46.16.239:8000/Match_Nash_Sport
+https://bl.video.matchtv.ru/media/playlist/free_d10054e3245839377104585927f08479/17_72477605/1080/e59fd6ff6bcd963c255273eb25e5c38f/2208978000.m3u8
+#http://185.46.16.239:8000/Match_Nash_Sport
 #EXTINF:-1 group-title="Спорт",Матч! Арена
 http://212.42.102.51:802/play/match_arena_hls
 #EXTINF:-1 group-title="Спорт",Матч! Боец
 http://212.42.102.51:802/play/match_boetz_hls
 #http://91.205.196.7:8000/play/a02s
 #EXTINF:-1 group-title="Спорт",Матч! Планета
-http://91.205.196.7:8000/play/a02u
+https://bl.video.matchtv.ru/media/playlist/free_04fc20484b40a76bf33b537081ec7bf3/17_72438189/1080/6863fd17014b627e6f0027d538646428/2208978000.m3u8
+#http://91.205.196.7:8000/play/a02u
 #EXTINF:-1 group-title="Спорт",Матч Премьер
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 group-title="Спорт",Матч! Футбол 1
@@ -1061,6 +1063,8 @@ http://185.46.16.239:8000/Eurosport_1
 #EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
 http://dmi3y-tv.online/hls/CH_START_TRIUMFHD720.m3u8
 #http://88.218.242.237:8001/Start_Triumf_HD
+#EXTINF:-1 group-title="Спорт",Старт Баскет
+https://bl.webcaster.pro/media/playlist/free_621d169e5c631c638136df3cb136c5c9/33_68881676/1080p/b32eaae5fbf1d2b8211543566a1d9a78/4914392769.m3u8
 #EXTINF:-1 group-title="Спорт",ТВ Спорт
 http://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 tvg-name="Channel LIVE1" group-title="Спорт",БУМ
