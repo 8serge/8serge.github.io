@@ -347,10 +347,13 @@ http://185.121.1.163:8083/TV1000/index.m3u8
 
 #EXTINF:-1 group-title="Кино",Viju+ Comedy HD
 http://185.46.16.239:8000/VIP_Comedy
+#https://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
 #EXTINF:-1 group-title="Кино",Viju+ Megahit HD
 http://185.46.16.239:8000/VIP_Megahit
+#https://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
 #EXTINF:-1 group-title="Кино",Viju+ Premiere HD
 http://185.46.16.239:8000/VIP_Premiere
+#https://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
 #EXTINF:-1 tvg-name="Viju+ Serial" group-title="Кино",Viju+ Serial
 http://176.113.48.221:8986/68
 #EXTINF:-1 group-title="Кино",Amedia Hit HD
