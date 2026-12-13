@@ -291,9 +291,9 @@ https://cdn-dvr.ntv.ru/svoya_igra/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино",Родное кино
 http://217.113.25.19:6333/play/a01y/index.m3u8
 #EXTINF:-1 group-title="Кино",Киносвидание
-
+https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
 #EXTINF:-1 group-title="Кино",Кинохит
-
+https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
 #EXTINF:-1 group-title="Кино",Кинокомедия
 http://185.46.16.239:8000/Fox_HD
 #EXTINF:-1 group-title="Кино",Киномикс
@@ -334,10 +334,13 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Nash_kinopokaz_H
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Kinopokaz_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NzMzNTk2NywiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NzMxMTY3LCJzZXNzaW9uX2lkIjoiY2FjNzJiNWIxNmIwZWEzM2JjOThiYjU5YjVhNDM4NDUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.2kIKnlbKycvjEMsF9hRKL2-qg0yxeQPzTKVojpwBB0Y
 #EXTINF:-1 group-title="Кино",Viju TV1000 HD
 http://91.205.196.7:8000/play/a02j
+#https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
 #EXTINF:-1 group-title="Кино",Viju TV1000 Русское HD
 http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
+#https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
 #EXTINF:-1 group-title="Кино",Viju TV1000 Action HD
 http://185.121.1.163:8083/TV1000/index.m3u8
+#https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
 #EXTINF:-1 group-title="Кино",Viju TV1000 Novella HD
 
 #EXTINF:-1 group-title="Кино",Viju TV1000 Romantica HD
@@ -351,7 +354,7 @@ http://185.46.16.239:8000/VIP_Premiere
 #EXTINF:-1 tvg-name="Viju+ Serial" group-title="Кино",Viju+ Serial
 http://176.113.48.221:8986/68
 #EXTINF:-1 group-title="Кино",Amedia Hit HD
-
+https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
 #EXTINF:-1 group-title="Кино",Amedia Premium HD
 
 #EXTINF:-1 group-title="Кино",Amedia 1
@@ -936,11 +939,11 @@ http://217.113.25.19:6333/play/a01b/index.m3u8
 #EXTINF:-1 tvg-name="TravelplusAdventure HD" group-title="Развлечения",Travel+Adventure HD
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=TravelplusAdventure_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5NzMzNTk2NywiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NzMxMTY3LCJzZXNzaW9uX2lkIjoiY2FjNzJiNWIxNmIwZWEzM2JjOThiYjU5YjVhNDM4NDUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.2kIKnlbKycvjEMsF9hRKL2-qg0yxeQPzTKVojpwBB0Y
 #EXTINF:-1 group-title="Развлечения",Food Network
-
+http://217.113.25.19:6333/play/a015/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Большая Азия
-
+https://flussonic.mkpnet.ru/tv-d5d21f78cdf69c47/video.m3u8
 #EXTINF:-1 group-title="Развлечения",Загородная жизнь
-
+https://flussonic.mkpnet.ru/tv-a651b413f5cb4c44/video.m3u8
 #EXTINF:-1 group-title="Развлечения",Моя Планета
 http://185.46.16.239:8000/Planeta_HD
 #EXTINF:-1 group-title="Развлечения",Зоопарк
@@ -998,7 +1001,7 @@ http://cdn-01.bonus-tv.ru:80/Kaleidoskop_edge/index.m3u8
 #EXTINF:-1 group-title="Развлечения" tvg-logo="https://iptvx.one/picons/univer-tv.png",UNIVER
 http://cdn.universmotri.ru/live/mq.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Развлечения",Глазами туриста
-
+http://217.113.25.19:6333/play/a03y/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Мужской
 https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 #EXTINF:-1 tvg-name="HD Russkiy Extreme" group-title="Развлечения",Русский экстрим
