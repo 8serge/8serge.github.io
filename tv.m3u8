@@ -297,7 +297,7 @@ https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
 #EXTINF:-1 group-title="Кино",Кинохит
 https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
 #EXTINF:-1 group-title="Кино",Кинокомедия
-http://185.46.16.239:8000/Fox_HD
+http://176.113.48.221:8986/113
 #EXTINF:-1 group-title="Кино",Киномикс
 http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="Кино",Кинопремьера HD
@@ -309,7 +309,7 @@ http://185.121.1.163:8083/Kinosemya/index.m3u8
 #EXTINF:-1 group-title="Кино",Киносерия
 
 #EXTINF:-1 group-title="Кино",Наше новое кино
-http://185.46.16.239:8000/Nickelodeon
+http://91.205.196.7:8000/play/a03k
 #EXTINF:-1 group-title="Кино",Комедия
 http://217.113.25.19:6333/play/a01a/index.m3u8
 #EXTINF:-1 tvg-name="Lubimoe HD" group-title="Кино",Любимое кино
@@ -348,14 +348,11 @@ http://185.121.1.163:8083/TV1000/index.m3u8
 #EXTINF:-1 group-title="Кино",Viju TV1000 Romantica HD
 
 #EXTINF:-1 group-title="Кино",Viju+ Comedy HD
-http://185.46.16.239:8000/VIP_Comedy
-#https://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
+https://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
 #EXTINF:-1 group-title="Кино",Viju+ Megahit HD
-http://185.46.16.239:8000/VIP_Megahit
-#https://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
+https://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
 #EXTINF:-1 group-title="Кино",Viju+ Premiere HD
-http://185.46.16.239:8000/VIP_Premiere
-#https://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
+https://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
 #EXTINF:-1 tvg-name="Viju+ Serial" group-title="Кино",Viju+ Serial
 http://176.113.48.221:8986/68
 #EXTINF:-1 group-title="Кино",Amedia Hit HD
@@ -389,8 +386,7 @@ http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 group-title="Кино",ТВ 21
 http://85.117.61.84/tv21/index.m3u8
 #EXTINF:-1 group-title="Кино",Еврокино
-http://185.46.16.239:8000/Yevrokino
-#http://vod.tuva.ru/eurokino/index.m3u8
+http://91.205.196.7:8000/play/a02o
 #EXTINF:-1 group-title="Кино",Иллюзион+
 http://217.113.25.19:6333/play/a01t/index.m3u8
 #EXTINF:-1 group-title="Кино",Scream HD
@@ -873,7 +869,7 @@ http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
 #EXTINF:-1 group-title="Детские",Том и Джерри
 https://rpn3.bozztv.com/dvrfl07/giatv-208314/playlist.m3u8
 #EXTINF:-1 group-title="Детские",Супергерои
-http://185.46.16.239:8000/National_Geographic_HD
+http://109.94.1.3:8080/132/index.m3u8
 #EXTINF:-1 group-title="Детские",Смайл ТВ HD
 https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=RuFF-srva63Sy7ZoA8q2KA&e=2092996075&scheme=https
 #EXTINF:-1 group-title="Детские",Ключайка
@@ -991,7 +987,7 @@ https://flussonic.mkpnet.ru/tv-d5d21f78cdf69c47/video.m3u8
 #EXTINF:-1 group-title="Развлечения",Загородная жизнь
 https://flussonic.mkpnet.ru/tv-a651b413f5cb4c44/video.m3u8
 #EXTINF:-1 group-title="Развлечения",Моя Планета
-http://185.46.16.239:8000/Planeta_HD
+http://vod.tuva.ru/myplanet/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Зоопарк
 #EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
 http://178.134.1.158:8081/zoopark/index.m3u8
@@ -1031,7 +1027,9 @@ http://185.121.1.163:8083/Avto24/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Авто Плюс
 http://185.161.224.211/dash/Avto_Plus_SDngbg23480d.ism/playlist.mpd
 #EXTINF:-1 group-title="Развлечения",Драйв
-http://185.46.16.239:8000/Drayv
+
+#EXTINF:-1 group-title="Развлечения",Мото Драйв
+http://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 #EXTINF:-1 group-title="Развлечения",HHQ
 https://bl.rutube.ru/livestream/2d7fa51716500fba52586d594201777f/index.m3u8?s=CWnRPnrACD5NsnvtIsP20A&e=2093170410&scheme=https
 #EXTINF:-1 group-title="Развлечения",ВДОХ
@@ -1076,7 +1074,6 @@ https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=0T
 http://212.42.102.51:802/play/match_igra_hls
 #EXTINF:-1 group-title="Спорт",Матч! СТРАНА
 https://bl.video.matchtv.ru/media/playlist/free_d10054e3245839377104585927f08479/17_72477605/1080/e59fd6ff6bcd963c255273eb25e5c38f/2208978000.m3u8
-#http://185.46.16.239:8000/Match_Nash_Sport
 #EXTINF:-1 group-title="Спорт",Матч! Арена
 http://212.42.102.51:802/play/match_arena_hls
 #EXTINF:-1 group-title="Спорт",Матч! Боец
@@ -1105,8 +1102,8 @@ http://91.205.196.7:8000/play/a02w
 #EXTINF:-1 group-title="Спорт",Viju+ Sport
 http://91.205.196.7:8000/play/a02y
 #EXTINF:-1 group-title="Спорт",Бокс ТВ
-http://185.46.16.239:8000/Eurosport_1
-#EXTINF:-1 group-title="Спорт",Старт
+http://217.113.25.19:6333/play/a03h/index.m3u8
+#EXTINF:-1 tvg-name="Start" group-title="Спорт",Старт
 
 #EXTINF:-1 group-title="Спорт",Старт Триумф
 #EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
