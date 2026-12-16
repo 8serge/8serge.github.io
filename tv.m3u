@@ -399,6 +399,10 @@ http://88.218.242.237:8001/Romance_HD
 http://88.218.242.237:8001/Suspense_HD
 #EXTINF:-1 group-title="Кино",plan_B HD
 
+#EXTINF:-1 group-title="Кино",Star Cinema
+http://185.249.173.133:3333/play/a0a9/index.m3u8
+#EXTINF:-1 group-title="Кино",Star Family
+http://185.249.173.133:3333/play/a0a8/index.m3u8
 #EXTINF:-1 tvg-name="Dorama" group-title="Кино",Дорама
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Dorama.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5Nzg1NjUwNSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MjUxNzA1LCJzZXNzaW9uX2lkIjoiN2Q3ZDdkZmI4ZDEyODBkNDk2OTI1NzZiNjBjOGZlZTUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.M2LKQjzQJYB-4Fn6qMXC84laLWMJd6CPMApPGMw7B3U
 #EXTINF:-1 tvg-name="Kinojam 1" group-title="Кино",KinoJam 1
@@ -443,7 +447,7 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Kinozal_1.m3u8&s
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Kinozal_2.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5Nzg1NjUwNSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MjUxNzA1LCJzZXNzaW9uX2lkIjoiN2Q3ZDdkZmI4ZDEyODBkNDk2OTI1NzZiNjBjOGZlZTUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.M2LKQjzQJYB-4Fn6qMXC84laLWMJd6CPMApPGMw7B3U
 #EXTINF:-1 tvg-name="Kinozal 3" group-title="Кинозалы",Ментовские войны
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Kinozal_3.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5Nzg1NjUwNSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MjUxNzA1LCJzZXNzaW9uX2lkIjoiN2Q3ZDdkZmI4ZDEyODBkNDk2OTI1NzZiNjBjOGZlZTUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.M2LKQjzQJYB-4Fn6qMXC84laLWMJd6CPMApPGMw7B3U
-#EXTINF:-1 tvg-name="Kinozal 5" group-title="Кинозалы",Солдаты
+#EXTINF:-1 tvg-name="Kinozal 5" group-title="Кинозалы",Кинозал 5
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Kinozal_5.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5Nzg1NjUwNSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MjUxNzA1LCJzZXNzaW9uX2lkIjoiN2Q3ZDdkZmI4ZDEyODBkNDk2OTI1NzZiNjBjOGZlZTUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.M2LKQjzQJYB-4Fn6qMXC84laLWMJd6CPMApPGMw7B3U
 #EXTINF:-1 tvg-name="Kinozal 6" group-title="Кинозалы",Некрасивая подружка
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Kinozal_6.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5Nzg1NjUwNSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MjUxNzA1LCJzZXNzaW9uX2lkIjoiN2Q3ZDdkZmI4ZDEyODBkNDk2OTI1NzZiNjBjOGZlZTUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.M2LKQjzQJYB-4Fn6qMXC84laLWMJd6CPMApPGMw7B3U
@@ -1103,7 +1107,7 @@ http://217.113.25.19:6333/play/a03x/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Дикая Рыбалка
 http://217.113.25.19:6333/play/a03w/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Дикий
-
+http://185.249.173.133:3333/play/a0ak/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Кто Куда
 
 #EXTINF:-1 tvg-name="MyStihiya" group-title="Развлечения",Моя стихия
@@ -1114,6 +1118,8 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=HD_Anim_Fam.m3u8
 http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Love Nature 4K
 
+#EXTINF:-1 group-title="Развлечения",Curiosity Stream
+http://185.249.173.133:3333/play/a08o/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Animal Planet HD
 https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=nWevGBaUk7fUEQJc53phlw&e=2095420797&scheme=https
 #http://91.205.196.7:8000/play/a029
@@ -1171,7 +1177,7 @@ http://stitch.teletarget.ru/vintera/terra/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Тайна ТВ
 https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=2EqBC0Fmi6AFe1SfsrjO7w&e=2093171276&scheme=https
 #EXTINF:-1 tvg-name="Тайны Галактики" group-title="Развлечения",Тайны Галактики
-
+http://185.249.173.133:3333/play/a07o/index.m3u8
 #EXTINF:-1 tvg-name="Nauchpop HD" group-title="Развлечения",VHS-ка Научпоп HD
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Nauchpop_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5Nzg1NjUwNSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MjUxNzA1LCJzZXNzaW9uX2lkIjoiN2Q3ZDdkZmI4ZDEyODBkNDk2OTI1NzZiNjBjOGZlZTUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.M2LKQjzQJYB-4Fn6qMXC84laLWMJd6CPMApPGMw7B3U
 #EXTINF:-1 tvg-name="OCEAN TV" group-title="Развлечения",Океан HD
