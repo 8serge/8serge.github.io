@@ -522,6 +522,8 @@ https://tvoetv.space/tvoetv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/85hJM1pk/Tvoe-TV-Umor.png" tvg-id="tvoetv-humor" group-title="Развлечения",Твоё ТВ HD Юмор
 https://tvoetv.space/tvoetv_humor/index.m3u8
 
+#EXTINF:-1 tvg-name="ANTENNA Криминальная Россия" group-title="Кинозалы",ANTENNA Криминальная Россия
+https://tv.antenna-tv.com/api/tv/v1/go/antenna-kriminalnaya-rossiya.m3u8
 #EXTINF:-1 tvg-name="ANTENNA Кинохит" group-title="Кинозалы",ANTENNA Кинохит
 https://cdn.rostelekom-cdn.sbs/live/vlCdeFc0z42zLAnB.m3u8
 #EXTINF:-1 tvg-name="ANTENNA Фантастика" group-title="Кинозалы",ANTENNA Фантастика
