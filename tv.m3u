@@ -723,6 +723,8 @@ https://cdn.rostelekom-cdn.sbs/live/HyZZmNF3BeFwF6D1.m3u8
 #EXTINF:-1 tvg-name="КАДР Малыши" group-title="Кинозалы",КАДР Малыши
 https://cdn.rostelekom-cdn.sbs/live/josLlRgte3-zuymS.m3u8
 
+#EXTINF:-1 group-title="Кинозалы",Top Films
+http://91.205.196.7:8000/play/a03e
 #EXTINF:-1 group-title="Кинозалы",Armenia Premium 6
 http://timeshift.arpinet.am/255/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Кинозалы",iTc
@@ -961,8 +963,8 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?serviceArea=MSK-SA-1&so
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Gulli.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5Nzg1NjUwNSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MjUxNzA1LCJzZXNzaW9uX2lkIjoiN2Q3ZDdkZmI4ZDEyODBkNDk2OTI1NzZiNjBjOGZlZTUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.M2LKQjzQJYB-4Fn6qMXC84laLWMJd6CPMApPGMw7B3U
 #EXTINF:-1 group-title="Детские",Мамонтенок ТВ
 https://venera.movify.tv/MamontRu/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Детские",Мама
-
+#EXTINF:-1 group-title="Детские",Top Mult
+http://91.205.196.7:8000/play/a03f
 #EXTINF:-1 group-title="Детские",Пингвин
 https://venera.movify.tv/PingvinRu/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="O" group-title="Детские",О!
