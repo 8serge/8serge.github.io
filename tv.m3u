@@ -1359,6 +1359,8 @@ https://streamtv1.serviciospararadios.es/hls/activatv/1_2/index.m3u8
 https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=cbBxY28nuagsCqN5HlPkXQ&e=2081939622&scheme=https
 #EXTINF:-1 group-title="Музыка",OldClip TV
 http://kinowalk.hopto.org/oldclip_live
+#EXTINF:-1 group-title="Музыка",SANSEY RU
+http://kinowalk.hopto.org/sansey_ru_live
 #EXTINF:-1 group-title="Музыка",Жар-Птица HD
 https://bl.rutube.ru/livestream/c93be53cba8a4ba6ac311b395a00f4d5/index.m3u8?s=3c-l4eQfnOIA0eX9t8ncOA&e=2097505260&scheme=https
 
