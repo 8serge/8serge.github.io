@@ -360,7 +360,7 @@ http://176.113.48.221:8986/68
 #EXTINF:-1 group-title="Кино",Amedia Hit HD
 https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
 #EXTINF:-1 group-title="Кино",Amedia Premium HD
-
+http://178.217.49.14:6001/play/113/index.m3u8
 #EXTINF:-1 group-title="Кино",Amedia 1
 http://217.113.25.19:6333/play/a034/index.m3u8
 #EXTINF:-1 group-title="Кино",Amedia 2
@@ -1186,8 +1186,8 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=OCEAN_TV.m3u8&se
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=HD_Eureka.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5Nzg1NjUwNSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MjUxNzA1LCJzZXNzaW9uX2lkIjoiN2Q3ZDdkZmI4ZDEyODBkNDk2OTI1NzZiNjBjOGZlZTUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.M2LKQjzQJYB-4Fn6qMXC84laLWMJd6CPMApPGMw7B3U
 #EXTINF:-1 tvg-name="Vremya" group-title="Развлечения",Время
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Vremya.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5Nzg1NjUwNSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MjUxNzA1LCJzZXNzaW9uX2lkIjoiN2Q3ZDdkZmI4ZDEyODBkNDk2OTI1NzZiNjBjOGZlZTUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.M2LKQjzQJYB-4Fn6qMXC84laLWMJd6CPMApPGMw7B3U
-#EXTINF:-1 group-title="Развлечения",История
-
+#EXTINF:-1 group-title="Развлечения",Вопросы и ответы
+http://178.217.49.14:6001/play/60/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Наука 2.0
 #EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
 http://vod.tuva.ru/nauka2/index.m3u8
@@ -1244,7 +1244,7 @@ http://176.113.48.221:8986/87
 #EXTINF:-1 group-title="Развлечения",Точка отрыва
 http://217.113.25.19:6333/play/a01w/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Здоровое ТВ
-
+http://178.217.49.14:6001/play/57/index.m3u8
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/englishclub.png" group-title="Развлечения",English Club TV
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 
