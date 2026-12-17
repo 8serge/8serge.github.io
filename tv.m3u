@@ -1353,6 +1353,8 @@ http://62.60.152.164:8000/play/a003/index.m3u8
 https://bss1.neterra.tv/magictv/stream_0.m3u8
 #EXTINF:-1 group-title="Музыка",Retro TV
 https://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w2024688549.m3u8
+#EXTINF:-1 group-title="Музыка",Activa TV
+https://streamtv1.serviciospararadios.es/hls/activatv/1_2/index.m3u8
 #EXTINF:-1 group-title="Музыка",VIVA Russia HD
 https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=cbBxY28nuagsCqN5HlPkXQ&e=2081939622&scheme=https
 #EXTINF:-1 group-title="Музыка",Жар-Птица HD
