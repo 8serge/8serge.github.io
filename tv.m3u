@@ -508,20 +508,24 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Kinopokaz_3.m3u8
 
 #EXTINF:-1 group-title="Кинозалы",Смотрим Кино и сериалы
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы",Смотрим Праздник
+#EXTINF:-1 group-title="Развлечения",Смотрим 100% Праздник
 https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
-#EXTINF:-1 group-title="Кинозалы",Смотрим Мужское
+#EXTINF:-1 group-title="Кинозалы",Смотрим 100% Мужское
 https://stream.smotrim.ru/hls3/fasttv02/playlist_3.m3u8
-#EXTINF:-1 group-title="Кинозалы",Смотрим Факты
+#EXTINF:-1 group-title="Развлечения",Смотрим 100% Факты
 https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
-#EXTINF:-1 group-title="Кинозалы",Смотрим Детское
+#EXTINF:-1 group-title="Кинозалы",Смотрим 100% Детское
 https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
-#EXTINF:-1 group-title="Кинозалы",Смотрим Классика
+#EXTINF:-1 group-title="Кинозалы",Смотрим 100% Классика
 https://stream.smotrim.ru/hls3/fasttv03/playlist_3.m3u8
-#EXTINF:-1 group-title="Кинозалы",Смотрим Любовь
+#EXTINF:-1 group-title="Кинозалы",Смотрим 100% Любовь
 https://stream.smotrim.ru/hls3/fasttv01/playlist_2.m3u8
-#EXTINF:-1 group-title="Кинозалы",Смотрим Горького
+#EXTINF:-1 group-title="Кинозалы",Смотрим 100% Горького
 https://stream.smotrim.ru/hls3/fasttv07/playlist_3.m3u8
+#EXTINF:-1 group-title="Развлечения",Смотрим 100% К одному
+https://stream.smotrim.ru/hls3/fasttv08/playlist_3.m3u8
+#EXTINF:-1 group-title="Развлечения",Смотрим 100% Ток-шоу
+https://stream.smotrim.ru/hls3/fasttv09/playlist_3.m3u8
 
 #EXTINF:-1 tvg-logo="http://tvoetv.space/tvoetv.png" tvg-id="tvoetv" group-title="Развлечения",Твоё ТВ HD
 https://tvoetv.space/tvoetv/index.m3u8
