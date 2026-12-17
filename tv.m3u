@@ -1232,8 +1232,6 @@ https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=HD_Russkiy_Extreme.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5Nzg1NjUwNSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MjUxNzA1LCJzZXNzaW9uX2lkIjoiN2Q3ZDdkZmI4ZDEyODBkNDk2OTI1NzZiNjBjOGZlZTUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.M2LKQjzQJYB-4Fn6qMXC84laLWMJd6CPMApPGMw7B3U
 #EXTINF:-1 group-title="Развлечения",Extreme Sports
 http://176.113.48.221:8986/27
-#EXTINF:-1 group-title="Развлечения",Red Bull TV HD
-https://bl.rutube.ru/livestream/45b30eef1b89857182b03db2c25631d9/index.m3u8?s=wYp-4RQsPr9DUqtv8i-Y1A&e=2093196689&scheme=https
 #EXTINF:-1 group-title="Развлечения",Ultra 4K Extreme
 
 #EXTINF:-1 group-title="Развлечения",Nautical Channel
@@ -1247,6 +1245,8 @@ http://217.113.25.19:6333/play/a01w/index.m3u8
 http://178.217.49.14:6001/play/57/index.m3u8
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/englishclub.png" group-title="Развлечения",English Club TV
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
+#EXTINF:-1 group-title="Развлечения",Red Bull TV HD
+https://bl.rutube.ru/livestream/45b30eef1b89857182b03db2c25631d9/index.m3u8?s=wYp-4RQsPr9DUqtv8i-Y1A&e=2093196689&scheme=https
 
 #EXTINF:-1 group-title="Спорт",Матч! HD
 https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=0TE_j0StNrZ8H2XrqyCxHA&e=2092679412&scheme=https
@@ -1366,6 +1366,8 @@ http://kinowalk.hopto.org/czmmusic_live
 #EXTINF:-1 group-title="Музыка",GH and RandB
 #EXTINF:-1 group-title="Музыка",bstmsc
 http://kinowalk.hopto.org/bstmsc_live
+#EXTINF:-1 group-title="Музыка",МУЗ-ТВ
+https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=19PKJh1u6hDpqUe0YgM2hA&e=2097514590&scheme=https
 
 #EXTINF:-1 group-title="Региональные",ЛенТВ 24
 https://bl.rutube.ru/livestream/dd022de9cc6c8af89409513fa0a6117a/index.m3u8?s=YHqOn_rzznQfZzR8qjcSvQ&e=2094222715&scheme=https
