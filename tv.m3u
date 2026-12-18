@@ -821,8 +821,6 @@ http://kinowalk.hopto.org/cmexye4ku_live
 http://kinowalk.hopto.org/kinolampa_live
 #EXTINF:-1 group-title="Кинозалы",Ламповое ТВ
 http://kinowalk.hopto.org/lampovoetv_live
-#EXTINF:-1 group-title="Кинозалы",Кинофильмы
-http://kinowalk.hopto.org/channel36569193_live
 #EXTINF:-1 group-title="Кинозалы",Time to Movie HD
 http://kinowalk.hopto.org/timetomovie_live
 #EXTINF:-1 group-title="Кинозалы",Time to Horror HD
@@ -849,8 +847,6 @@ https://kinowalk.hopto.org/wfliq_live
 http://kinowalk.hopto.org/vb-all-in-one_live
 #EXTINF:-1 group-title="Кинозалы",MovieToper HD
 http://kinowalk.hopto.org/movietoper_live
-#EXTINF:-1 group-title="Кинозалы",FilmOFF HD
-https://ab2262fdd9c5.eu-central-1.playback.live-video.net/api/video/v1/eu-central-1.061051251131.channel.3OKSM82OFkLh.m3u8
 #EXTINF:-1 group-title="Кинозалы",RE_BOOT
 http://kinowalk.hopto.org/re_boot_live
 #EXTINF:-1 group-title="Кинозалы",VHS Кино
@@ -867,20 +863,14 @@ http://kinowalk.hopto.org/vhs90s_live
 http://kinowalk.hopto.org/channel36774366_live
 #EXTINF:-1 group-title="Кинозалы",КиноБар
 rtmp://vkvsd79.okcdn.ru/playback/11865043512184?stkn=iP9X2jyo6Zr-w_LUZKkXvBaBp3-lOX9JjFgyOpcPnbsjorW-MN9cBeUsyuGVMWt0uqYPqhnhKxwK&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="Кинозалы",FantasticMistyc
-rtmp://vkvsd199.okcdn.ru/playback/3780958366657?stkn=c3qCEto7Z19Gl6AT2PFZujdHvggU3zjJ1Wd4nvkEESOm9yVb5Ua8iL_YwVUg7G8dNsZOAkV5dUs&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 #EXTINF:-1 group-title="Кинозалы",TV Series
 rtmp://vkvsd258.okcdn.ru/playback/4212830514154?stkn=3-5AxYkRTClGxxwNYsB-PosDfNMu_Z8wVCxKPRiA5P1eG-dXv3IyUKjRPAmaGd92HY3VjEPNPE4&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="Кинозалы",Kino.Online
-rtmp://vkvsd80.okcdn.ru/playback/11445095639945?stkn=isz4WXJ0c-P9MNBOKakZS1dQYkSmIEQX81ccorrT3ZqaCJiGkrCrrBEClpFFXVYJSlMjslcRhb0A&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 #EXTINF:-1 group-title="Кинозалы",VK Кино и сериалы
 rtmp://vkvsd196.okcdn.ru/playback/12955145284352?stkn=z4T70nsJfsesUP9S-NMciqKLtV28OVwB4wSZwnZGL1vbVtF0_YHglWGItLNxQ-oA7FpUPpPxox0&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 #EXTINF:-1 group-title="Кинозалы",VK Кино 1
 rtmp://vkvsd249.okcdn.ru/playback/11476322626375?stkn=6ZvE0ZY2mEWWoiyODjhS5OPDNBY7YlMNap9wZyAnU7TmJXeKb9JPFfONHCd59AjyYkTygJHec4A&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 #EXTINF:-1 group-title="Кинозалы",VK Кино 2
 rtmp://vkvsd243.okcdn.ru/playback/10472252320626?stkn=vjSgQTBCvo-PV2KkzjQWix-AgQOqVwI7Lffm0fYrTHUMC4ggE3p89R0ODQzGziywj1dRaMj3VoA&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="Кинозалы",ZSMEDIA
-rtmp://vkvsd251.okcdn.ru/playback/3193011317595?stkn=W9XLVL6g8_mjPFdboe8diHBt2f8QhTG-ACCM0hfYdhbiAMlXT-4FSgUAo6r7xkePFP-OEOkxPqY&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
 #EXTINF:-1 group-title="Кинозалы",Киножелезо
 https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=gMBYxSllxsSYVvLG71o4eg&e=2066519765&scheme=https
@@ -1213,7 +1203,7 @@ http://178.124.153.123:44400/rtg
 #EXTINF:-1 group-title="Развлечения",Авто 24
 http://185.121.1.163:8083/Avto24/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Авто Плюс
-http://185.161.224.211/dash/Avto_Plus_SDngbg23480d.ism/playlist.mpd
+http://91.205.196.7:8000/play/a026
 #EXTINF:-1 group-title="Развлечения",Драйв
 http://line.krishkaz.com:80/peterwanke/5F92DC/1478623
 #EXTINF:-1 group-title="Развлечения",Мото Драйв
@@ -1243,8 +1233,7 @@ http://176.113.48.221:8986/27
 #EXTINF:-1 group-title="Развлечения",Ultra 4K Extreme
 
 #EXTINF:-1 group-title="Развлечения",Nautical Channel
-#EXTVLCOPT:http-user-agent=WINK/RT_(Android_TV/11)_WinkPlayer_AppleWebKit/537.36
-https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8
+
 #EXTINF:-1 group-title="Развлечения",Big planet
 http://176.113.48.221:8986/87
 #EXTINF:-1 group-title="Развлечения",Точка отрыва
@@ -1254,7 +1243,6 @@ http://178.217.49.14:6001/play/57/index.m3u8
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/englishclub.png" group-title="Развлечения",English Club TV
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 #EXTINF:-1 group-title="Развлечения",Red Bull TV HD
-https://bl.rutube.ru/livestream/45b30eef1b89857182b03db2c25631d9/index.m3u8?s=wYp-4RQsPr9DUqtv8i-Y1A&e=2093196689&scheme=https
 
 #EXTINF:-1 group-title="Спорт",Матч! HD
 https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=0TE_j0StNrZ8H2XrqyCxHA&e=2092679412&scheme=https
