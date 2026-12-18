@@ -1487,3 +1487,5 @@ https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=mj
 http://109.94.1.3:8080/25/index.m3u8
 #EXTINF:-1 group-title="Региональные",Культ Медиа
 http://streaming.astrakhan.ru/telplushd/index.m3u8
+#EXTINF:-1 group-title="Региональные",Радио Хит Оренбург
+https://bl.rutube.ru/livestream/18eda61a347b781dd765b410133ef33a/index.m3u8?s=hWeiArcGwhOe_Ugzl18mfQ&e=2097592311&scheme=https
