@@ -1001,7 +1001,6 @@ http://217.113.25.19:6333/play/a04a/index.m3u8
 https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
 #EXTINF:-1 tvg-name="russian ship HD" group-title="Детские",Плюс/Минус 16
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=russian_ship_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5Nzg1NjUwNSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MjUxNzA1LCJzZXNzaW9uX2lkIjoiN2Q3ZDdkZmI4ZDEyODBkNDk2OTI1NzZiNjBjOGZlZTUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.M2LKQjzQJYB-4Fn6qMXC84laLWMJd6CPMApPGMw7B3U
-
 #EXTINF:-1 tvg-name="Nickelodeon" group-title="Детские",Nickelodeon
 https://bl.rutube.ru/livestream/e902c1a059034a1537430b2aa5aedece/index.m3u8?s=7OEhaXE0UMY6hVv-eTMFTA&e=2095420559&scheme=https
 #EXTINF:-1 tvg-name="Cartoon Network" group-title="Детские",Cartoon Network
@@ -1014,7 +1013,8 @@ http://timeshift.arpinet.am/171/tracks-v1a1/mono.ts.m3u8
 http://91.205.196.7:8000/play/a01q
 #EXTINF:-1 tvg-name="Multilandiya" group-title="Детские",Мультиландия
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Multilandiya.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5Nzg1NjUwNSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MjUxNzA1LCJzZXNzaW9uX2lkIjoiN2Q3ZDdkZmI4ZDEyODBkNDk2OTI1NzZiNjBjOGZlZTUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.M2LKQjzQJYB-4Fn6qMXC84laLWMJd6CPMApPGMw7B3U
-
+#EXTINF:-1 group-title="Детские",Da Vinci
+http://185.249.173.133:3333/play/a0az/index.m3u8
 #EXTINF:-1 group-title="Детские",CHD TV
 http://194.26.229.213/souzmultfilm/index.m3u8
 #EXTINF:-1 group-title="Детские",Солнце
@@ -1122,8 +1122,6 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=MyStihiya.m3u8&s
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=HD_Anim_Fam.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5Nzg1NjUwNSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MjUxNzA1LCJzZXNzaW9uX2lkIjoiN2Q3ZDdkZmI4ZDEyODBkNDk2OTI1NzZiNjBjOGZlZTUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.M2LKQjzQJYB-4Fn6qMXC84laLWMJd6CPMApPGMw7B3U
 #EXTINF:-1 group-title="Развлечения",Аква ТВ
 http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
-#EXTINF:-1 group-title="Развлечения",Da Vinci
-http://185.249.173.133:3333/play/a0az/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Love Nature 4K
 
 #EXTINF:-1 group-title="Развлечения",Curiosity Stream
