@@ -1163,7 +1163,8 @@ http://176.113.48.221:8986/98
 http://88.218.242.237:8001/The_Explorers_HD
 
 #EXTINF:-1 tvg-name="History HD" group-title="Развлечения",History HD
-
+#EXTVLCOPT:http-user-agent=VLC/3.0.24 LibVLC/3.0.24
+http://217.216.179.29:80/play/live.php?mac=00:1A:79:4D:00:A9&stream=1372060&extension=ts
 #EXTINF:-1 tvg-name="History 2 HD" group-title="Развлечения",History 2 HD
 
 #EXTINF:-1 tvg-name="Точка. РФ" group-title="Развлечения",Точка. РФ
