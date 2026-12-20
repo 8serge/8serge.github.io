@@ -1109,7 +1109,7 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=HD_Anim_Fam.m3u8
 #EXTINF:-1 group-title="Развлечения",Аква ТВ
 http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Love Nature 4K
-http://217.216.179.29:80/play/live.php?mac=00:1A:79:24:0C:0B&stream=1372014&extension=ts
+
 #EXTINF:-1 group-title="Развлечения",Curiosity Stream
 http://185.249.173.133:3333/play/a08o/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Animal Planet HD
