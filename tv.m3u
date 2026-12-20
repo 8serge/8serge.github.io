@@ -265,7 +265,7 @@ http://178.217.49.14:6001/play/56/index.m3u8
 #EXTINF:-1 group-title="Кино",Советское кино
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 group-title="Кино",Классика Кино
-
+https://stitch.teletarget.ru/peerstv/movieclassic/index.m3u8
 #EXTINF:-1 group-title="Кино",НТВ Сериал
 https://cdn.ntv.ru/th_serial/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино",НТВ Хит
