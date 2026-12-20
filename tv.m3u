@@ -355,15 +355,15 @@ https://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
 https://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
 #EXTINF:-1 tvg-name="Viju+ Serial" group-title="Кино",Viju+ Serial
 http://176.113.48.221:8986/68
-#EXTINF:-1 tvg-logo="http://peaktv.su/img/logos/kino/VIASATKINO200.png" group-title="Кино",Viasat Kino HD
+#EXTINF:-1 tvg-logo="http://peaktv.su/img/logos/kino/VIASATKINO200.png" group-title="Кино",Viasat Kino HD CEE
 http://217.216.179.29:80/play/live.php?mac=00:1A:79:24:0C:0B&stream=1371975&extension=ts
-#EXTINF:-1 tvg-logo="http://peaktv.su/img/logos/kino/VIASATKINOWORLD200.png" group-title="Кино",Viasat Kino World
+#EXTINF:-1 tvg-logo="http://peaktv.su/img/logos/kino/VIASATKINOWORLD200.png" group-title="Кино",Viasat Kino World CEE
 http://217.216.179.29:80/play/live.php?mac=00:1A:79:24:0C:0B&stream=1371976&extension=ts
-#EXTINF:-1 tvg-logo="http://peaktv.su/img/logos/kino/VIASATKINOACTION200.png" group-title="Кино",Viasat Kino Action HD
+#EXTINF:-1 tvg-logo="http://peaktv.su/img/logos/kino/VIASATKINOACTION200.png" group-title="Кино",Viasat Kino Action HD CEE
 http://217.216.179.29:80/play/live.php?mac=00:1A:79:24:0C:0B&stream=1371977&extension=ts
-#EXTINF:-1 tvg-logo="http://peaktv.su/img/logos/kino/VIASATKINOCOMEDY200.png" group-title="Кино",Viasat Kino Comedy HD
+#EXTINF:-1 tvg-logo="http://peaktv.su/img/logos/kino/VIASATKINOCOMEDY200.png" group-title="Кино",Viasat Kino Comedy HD CEE
 http://217.216.179.29:80/play/live.php?mac=00:1A:79:24:0C:0B&stream=1371978&extension=ts
-#EXTINF:-1 tvg-logo="http://peaktv.su/img/logos/kino/VIASATKINOMEGAHIT200.png" group-title="Кино",Viasat Kino Megahit HD
+#EXTINF:-1 tvg-logo="http://peaktv.su/img/logos/kino/VIASATKINOMEGAHIT200.png" group-title="Кино",Viasat Kino Megahit HD CEE
 http://217.216.179.29:80/play/live.php?mac=00:1A:79:24:0C:0B&stream=1371979&extension=ts
 #EXTINF:-1 group-title="Кино",Amedia Hit HD
 https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
