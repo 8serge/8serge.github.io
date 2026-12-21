@@ -527,9 +527,9 @@ https://stream.smotrim.ru/hls3/fasttv01/playlist_2.m3u8
 #EXTINF:-1 group-title="Кинозалы",Смотрим 100% Горького
 https://stream.smotrim.ru/hls3/fasttv07/playlist_3.m3u8
 #EXTINF:-1 group-title="Развлечения",Смотрим 100% К одному
-https://stream.smotrim.ru/hls3/fasttv08/playlist_3.m3u8
+https://stream.smotrim.ru/hls3/fasttv08/playlist_2.m3u8
 #EXTINF:-1 group-title="Развлечения",Смотрим 100% Ток-шоу
-https://stream.smotrim.ru/hls3/fasttv09/playlist_3.m3u8
+https://stream.smotrim.ru/hls3/fasttv09/playlist_2.m3u8
 
 #EXTINF:-1 tvg-logo="http://tvoetv.space/tvoetv.png" tvg-id="tvoetv" group-title="Развлечения",Твоё ТВ HD
 https://tvoetv.space/tvoetv/index.m3u8
