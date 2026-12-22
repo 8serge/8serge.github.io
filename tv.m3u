@@ -396,7 +396,7 @@ http://88.218.242.237:8001/Romance_HD
 #EXTINF:-1 group-title="Кино",9‑1‑1
 http://88.218.242.237:8001/Suspense_HD
 #EXTINF:-1 group-title="Кино",Plan_B HD
-
+https://cdn.rostelekom-cdn.sbs/live/R8y1dr67XWa-jDM-.m3u8
 #EXTINF:-1 group-title="Кино",Star Cinema
 https://edge-fast.evrideo.tv/4e160454-ffee-4efc-beb6-a141b0343f51_0_HLS/manifest.m3u8
 #EXTINF:-1 group-title="Кино",Star Family
@@ -1081,13 +1081,13 @@ https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=Km
 #EXTINF:-1 group-title="Развлечения",Охота и рыбалка
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Диалоги о рыбалке
-
+https://cdn.rostelekom-cdn.sbs/live/nrTL-3SSnrVf3SyM.m3u8
 #EXTINF:-1 group-title="Развлечения",Дикая Охота
 http://217.113.25.19:6333/play/a03x/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Дикая Рыбалка
 http://217.113.25.19:6333/play/a03w/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Дикий
-
+https://cdn.rostelekom-cdn.sbs/live/7uFkyJz4wlEUeRXg.m3u8
 #EXTINF:-1 group-title="Развлечения",Кто Куда
 
 #EXTINF:-1 tvg-name="MyStihiya" group-title="Развлечения",Моя стихия
@@ -1097,7 +1097,7 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=HD_Anim_Fam.m3u8
 #EXTINF:-1 group-title="Развлечения",Аква ТВ
 http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Love Nature 4K
-
+https://cdn.rostelekom-cdn.sbs/live/lg0ffMx-YLU_Y-CQ.m3u8
 #EXTINF:-1 group-title="Развлечения",Curiosity Stream
 
 #EXTINF:-1 group-title="Развлечения",Animal Planet HD
@@ -1153,7 +1153,7 @@ http://stitch.teletarget.ru/vintera/terra/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Тайна ТВ
 https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=2EqBC0Fmi6AFe1SfsrjO7w&e=2093171276&scheme=https
 #EXTINF:-1 tvg-name="Тайны Галактики" group-title="Развлечения",Тайны Галактики
-
+https://cdn.rostelekom-cdn.sbs/live/tvPxAjyTALhquDV1.m3u8
 #EXTINF:-1 tvg-name="Nauchpop HD" group-title="Развлечения",VHS-ка Научпоп HD
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Nauchpop_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODQ0OTQ2MywiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk3ODQ0NjYzLCJzZXNzaW9uX2lkIjoiM2ZkZjJmMmU5OGMyMGUzY2IyNGI3OGYyZDUyYTg3NTEiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HQTy5FKDleZbEf379rjm93KddBMR_xwXXo4v5PUxNeI
 #EXTINF:-1 tvg-name="OCEAN TV" group-title="Развлечения",Океан HD
@@ -1217,7 +1217,7 @@ http://176.113.48.221:8986/27
 #EXTINF:-1 group-title="Развлечения",Ultra 4K Extreme
 
 #EXTINF:-1 group-title="Развлечения",Nautical Channel
-
+https://cdn.rostelekom-cdn.sbs/live/oEmFdB_kC3LLMPc4.m3u8
 #EXTINF:-1 group-title="Развлечения",Big planet
 http://176.113.48.221:8986/87
 #EXTINF:-1 group-title="Развлечения",Точка отрыва
@@ -1251,13 +1251,21 @@ http://217.113.25.19:6333/play/a039/index.m3u8
 http://185.57.68.33/110/mpegts
 #http://timeshift.arpinet.am/110/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Спорт",Футбол
+https://cdn.rostelekom-cdn.sbs/live/8-wUtvDZ6qBYfosK.m3u8
+#EXTINF:-1 group-title="Спорт",Окко.Футбол HD
+https://cdn.rostelekom-cdn.sbs/live/WM7xb_-gSfWsMKGL.m3u8
+#EXTINF:-1 group-title="RU ✪ Спорт | SPORT ",Окко.Спорт HD
+
+#EXTINF:-1 group-title="RU ✪ Спорт | SPORT ",Окко.Прайм Спорт HD
+https://cdn.rostelekom-cdn.sbs/live/Ay-_8Gy92G2EkRTU.m3u8
+#EXTINF:-1 group-title="RU ✪ Спорт | SPORT ",Окко.Чемпионат
 
 #EXTINF:-1 group-title="Спорт",Eurosport 1 HD
 http://62.89.17.130:4451/play/a01d/index.m3u8
 #EXTINF:-1 group-title="Спорт",Eurosport 2 HD
 http://62.89.17.130:4451/play/a01m/index.m3u8
 #EXTINF:-1 group-title="Спорт",viju+ Viasat Sport HD
-
+https://cdn.rostelekom-cdn.sbs/live/vjIhPTzCibUgJonA.m3u8
 #EXTINF:-1 group-title="Спорт",Бокс ТВ
 http://217.113.25.19:6333/play/a03h/index.m3u8
 #EXTINF:-1 group-title="Спорт",FightBox HD
@@ -1285,15 +1293,15 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Futbolnyy_HD.m3u
 #EXTINF:-1 tvg-name="Volleyball HD" group-title="Спорт",Волейбол
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Volleyball_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODQ0OTQ2MywiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk3ODQ0NjYzLCJzZXNzaW9uX2lkIjoiM2ZkZjJmMmU5OGMyMGUzY2IyNGI3OGYyZDUyYTg3NTEiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HQTy5FKDleZbEf379rjm93KddBMR_xwXXo4v5PUxNeI
 #EXTINF:-1 group-title="Спорт",KHL Prime
-
+https://cdn.rostelekom-cdn.sbs/live/0a27_704pyJdt4rd.m3u8
 #EXTINF:-1 group-title="Спорт",KHL
 http://85.117.61.84/khl/index.m3u8
 #EXTINF:-1 group-title="Спорт",Астрахань.Ru Sport
 https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
 #EXTINF:-1 group-title="Спорт",Setanta Sports 1
-
+https://cdn.rostelekom-cdn.sbs/live/6NHvu4jEjKEUwVsZ.m3u8
 #EXTINF:-1 group-title="Спорт",Setanta Sports 2
-
+https://cdn.rostelekom-cdn.sbs/live/V8q__taw0z-Txd1p.m3u8
 #EXTINF:-1 group-title="Спорт",Setanta Sports 3
 http://85.117.61.84/setanta3/index.m3u8
 #EXTINF:-1 group-title="Спорт",Sky Sports Premier League HD UK
