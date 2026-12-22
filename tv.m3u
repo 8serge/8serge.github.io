@@ -798,8 +798,6 @@ http://kinowalk.hopto.org/zhekos_live
 http://kinowalk.hopto.org/chowamigo_live
 #EXTINF:-1 group-title="Кинозалы",VideoArsenal
 http://kinowalk.hopto.org/videoarsenal_live.m3u8
-#EXTINF:-1 group-title="Кинозалы",MrErrorHQ
-https://assimilator.tv/uploads/MrErrorHQ.m3u8
 #EXTINF:-1 group-title="Кинозалы",KinoMix
 http://kinowalk.hopto.org/yurich_kinomix_live
 #EXTINF:-1 group-title="Кинозалы",АPRICUS
@@ -962,6 +960,8 @@ https://bl.rutube.ru/livestream/478a825bfd784e1e9de08ceceb3d2121/index.m3u8?s=iK
 https://kinowalk.hopto.org/kanaldisneyonline_live
 #EXTINF:-1 group-title="Детские",FoxKids-Remastered
 https://kinowalk.hopto.org/foxkids_remastered_live
+#EXTINF:-1 group-title="Детские",MrErrorHQ
+https://assimilator.tv/uploads/MrErrorHQ.m3u8
 #EXTINF:-1 group-title="Детские",Kycman
 http://kinowalk.hopto.org/kycman_live
 #EXTINF:-1 group-title="Детские",2x2
