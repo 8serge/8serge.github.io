@@ -1254,11 +1254,11 @@ http://185.57.68.33/110/mpegts
 https://cdn.rostelekom-cdn.sbs/live/8-wUtvDZ6qBYfosK.m3u8
 #EXTINF:-1 group-title="Спорт",Окко.Футбол HD
 https://cdn.rostelekom-cdn.sbs/live/WM7xb_-gSfWsMKGL.m3u8
-#EXTINF:-1 group-title="RU ✪ Спорт | SPORT ",Окко.Спорт HD
+#EXTINF:-1 group-title="Спорт",Окко.Спорт HD
 
-#EXTINF:-1 group-title="RU ✪ Спорт | SPORT ",Окко.Прайм Спорт HD
+#EXTINF:-1 group-title="Спорт",Окко.Прайм Спорт HD
 https://cdn.rostelekom-cdn.sbs/live/Ay-_8Gy92G2EkRTU.m3u8
-#EXTINF:-1 group-title="RU ✪ Спорт | SPORT ",Окко.Чемпионат
+#EXTINF:-1 group-title="Спорт",Окко.Чемпионат
 
 #EXTINF:-1 group-title="Спорт",Eurosport 1 HD
 http://62.89.17.130:4451/play/a01d/index.m3u8
