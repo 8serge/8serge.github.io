@@ -344,9 +344,9 @@ http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 http://185.121.1.163:8083/TV1000/index.m3u8
 #https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
 #EXTINF:-1 group-title="Кино",Viju TV1000 Новелла HD
-
+http://217.216.179.29:80/live/eg01WH8pMa/73VuiggMAb/1371900.ts
 #EXTINF:-1 group-title="Кино",Viju TV1000 Romantica HD
-
+http://217.216.179.29:80/live/eg01WH8pMa/73VuiggMAb/1371901.ts
 #EXTINF:-1 group-title="Кино",Viju+ Comedy HD
 https://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
 #EXTINF:-1 group-title="Кино",Viju+ Megahit HD
@@ -355,6 +355,16 @@ https://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
 https://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
 #EXTINF:-1 tvg-name="Viju+ Serial" group-title="Кино",Viju+ Serial
 http://176.113.48.221:8986/68
+
+#EXTINF:-1 group-title="Кино",Viasat Kino HD
+http://217.216.179.29:80/live/fralftal/f190323l/1371975.ts
+#EXTINF:-1 group-title="Кино",Viasat Kino World
+http://217.216.179.29:80/live/fralftal/f190323l/1371976.ts
+#EXTINF:-1 group-title="Кино",Viasat Kino Action HD
+http://217.216.179.29:80/live/fralftal/f190323l/1371977.ts
+#EXTINF:-1 group-title="Кино",Viasat Kino Comedy HD
+http://217.216.179.29:80/live/fralftal/f190323l/1371978.ts
+
 #EXTINF:-1 group-title="Кино",Amedia Hit HD
 https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
 #EXTINF:-1 group-title="Кино",Amedia Premium HD
@@ -1006,9 +1016,9 @@ https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=Vs
 #EXTINF:-1 tvg-name="Cartoonito" group-title="Детские",Cartoonito
 http://timeshift.arpinet.am/171/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Nicktoons" group-title="Детские",Nicktoons
-
+http://217.216.179.29:80/live/eg01WH8pMa/73VuiggMAb/1372146.ts
 #EXTINF:-1 tvg-name="Nick Jr." group-title="Детские",Nick Jr.
-
+http://217.216.179.29:80/live/eg01WH8pMa/73VuiggMAb/1372145.ts
 #EXTINF:-1 tvg-name="Multilandiya" group-title="Детские",Мультиландия
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Multilandiya.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODQ0OTQ2MywiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk3ODQ0NjYzLCJzZXNzaW9uX2lkIjoiM2ZkZjJmMmU5OGMyMGUzY2IyNGI3OGYyZDUyYTg3NTEiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HQTy5FKDleZbEf379rjm93KddBMR_xwXXo4v5PUxNeI
 #EXTINF:-1 group-title="Детские",Da Vinci
@@ -1101,7 +1111,7 @@ http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Love Nature 4K
 https://cdn.rostelekom-cdn.sbs/live/lg0ffMx-YLU_Y-CQ.m3u8
 #EXTINF:-1 group-title="Развлечения",Curiosity Stream
-
+http://217.216.179.29:80/live/eg01WH8pMa/73VuiggMAb/1372043.ts
 #EXTINF:-1 group-title="Развлечения",Animal Planet HD
 https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=nWevGBaUk7fUEQJc53phlw&e=2095420797&scheme=https
 #EXTINF:-1 group-title="Развлечения",Discovery Channel HD
@@ -1124,14 +1134,22 @@ http://176.113.48.221:8986/40
 http://176.113.48.221:8986/59
 #EXTINF:-1 group-title="Развлечения",Viju Planet
 http://176.113.48.221:8986/98
+
+#EXTINF:-1 group-title="Развлечения",Viasat Explore HD
+http://217.216.179.29:80/live/GpaWCpzS/lDgpwa7z/1372085.ts
+#EXTINF:-1 group-title="Развлечения",Viasat History HD
+http://217.216.179.29:80/live/GpaWCpzS/lDgpwa7z/1372086.ts
+#EXTINF:-1 group-title="Развлечения",Viasat Nature
+http://217.216.179.29:80/live/GpaWCpzS/lDgpwa7z/1372087.ts
+
 #EXTINF:-1 tvg-name="The Explorers" group-title="Развлечения",The Explorers
 http://88.218.242.237:8001/The_Explorers_HD
 #EXTINF:-1 tvg-logo="http://peaktv.su/img/logos/poznanie/travel-xp-hd.png" group-title="Развлечения",TravelXP HD
-
+http://217.216.179.29:80/live/xcF4eXsN/ncp34ljOizIPEU7j/1372021.ts
 #EXTINF:-1 tvg-name="History HD" group-title="Развлечения",History HD
-
-#EXTINF:-1 tvg-name="History 2 HD" group-title="Развлечения",History 2 HD
-
+http://217.216.179.29:80/live/xcF4eXsN/ncp34ljOizIPEU7j/1372060.ts
+#EXTINF:-1 tvg-name="History 2 HD" group-title="Развлечения",H2 HD
+http://217.216.179.29:80/live/xcF4eXsN/ncp34ljOizIPEU7j/1372061.ts
 #EXTINF:-1 tvg-name="Точка. РФ" group-title="Развлечения",Точка. РФ
 http://217.113.25.19:6333/play/a00x/index.m3u8
 #EXTINF:-1 tvg-name="Техно 24" group-title="Развлечения",Техно 24
@@ -1259,11 +1277,11 @@ https://cdn.rostelekom-cdn.sbs/live/8-wUtvDZ6qBYfosK.m3u8
 #EXTINF:-1 group-title="Спорт",Окко.Футбол HD
 https://cdn.rostelekom-cdn.sbs/live/WM7xb_-gSfWsMKGL.m3u8
 #EXTINF:-1 group-title="Спорт",Окко.Спорт HD
-
+http://217.216.179.29:80/live/kenansalviz/5DPRtKQkXj/1371815.ts
 #EXTINF:-1 group-title="Спорт",Окко.Прайм Спорт HD
 https://cdn.rostelekom-cdn.sbs/live/Ay-_8Gy92G2EkRTU.m3u8
 #EXTINF:-1 group-title="Спорт",Окко.Чемпионат
-
+http://217.216.179.29:80/live/kenansalviz/5DPRtKQkXj/1371817.ts
 #EXTINF:-1 group-title="Спорт",Eurosport 1 HD
 http://62.89.17.130:4451/play/a01d/index.m3u8
 #EXTINF:-1 group-title="Спорт",Eurosport 2 HD
