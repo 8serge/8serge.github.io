@@ -731,6 +731,8 @@ https://cityeden.catcast.tv/content/40783/index.m3u8
 #EXTINF:-1 group-title="Кинозалы" tvg-logo="https://www.cityeden.info/logotv/logotip_telenovella.png",Сити Эдем ТелеНовелла
 https://cityeden.catcast.tv/content/46209/index.m3u8
 
+#EXTINF:-1 tvg-id="otv" group-title="Кинозалы",OTV
+https://dash2.antik.sk/live/otv/playlist.m3u8
 #EXTINF:0 group-title="Кинозалы" tvg-logo="https://iptvx.one/picons/kino-24.png",Kino 24
 https://venera.movify.tv/Kino24Ru/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Кинозалы",Armenia Premium 6
@@ -1228,6 +1230,8 @@ http://178.217.49.14:6001/play/57/index.m3u8
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 #EXTINF:-1 group-title="Развлечения",TVM Channel
 http://cdn-01.bonus-tv.ru:80/tvm_edge/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-id="kvartal_tv" group-title="Развлечения",Kvartal TV
+https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
 
 #EXTINF:-1 group-title="Спорт",Матч! HD
 https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=0TE_j0StNrZ8H2XrqyCxHA&e=2092679412&scheme=https
