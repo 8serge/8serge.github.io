@@ -1361,7 +1361,7 @@ http://62.60.152.164:8000/play/a003/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/magic-tv-bg.png" group-title="Музыка",MAGIC
 https://bss1.neterra.tv/magictv/stream_0.m3u8
-#EXTINF:-1 group-title="Музыка",Retro TV
+#EXTINF:-1 group-title="Музыка",RETRO
 https://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w2024688549.m3u8
 #EXTINF:-1 group-title="Музыка",Activa TV
 https://streamtv1.serviciospararadios.es/hls/activatv/1_2/index.m3u8
@@ -1396,6 +1396,16 @@ https://m2b2.worldcast.tv:7443/dancetelevisionfive/2/dancetelevisionfive.m3u8
 http://217.113.25.19:6333/play/a01u/index.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-logo="https://iptvx.one/picons/bridge-hd.png" tvg-id="bridge-hd",Bridge TV Deluxe
 http://217.113.25.19:6333/play/a010/index.m3u8
+#EXTINF:-1 group-title="Музыка",Bridge ROCK HD
+http://45.67.32.9:8000/play/7364.m3u8
+#EXTINF:-1 group-title="Музыка",Bridge HITS HD
+http://45.67.32.9:8000/play/7352.m3u8
+#EXTINF:-1 group-title="Музыка",Bridge Шлягер
+http://45.67.32.9:8000/play/5014.m3u8
+#EXTINF:-1 group-title="Музыка",AIVA HD
+http://45.67.32.9:8000/play/4309.m3u8
+#EXTINF:-1 group-title="Музыка",Russian Music Box HD
+http://45.67.32.9:8000/play/496.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-logo="https://iptvx.one/picons/europa-plus-tv.png" tvg-id="europa-plus-tv",Europa Plus TV
 http://217.113.25.19:6333/play/a01q/index.m3u8
 #EXTINF:-1 group-title="Музыка",Kiss HD
