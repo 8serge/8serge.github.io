@@ -1256,8 +1256,10 @@ http://178.217.49.14:6001/play/57/index.m3u8
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 #EXTINF:-1 group-title="Развлечения",TVM Channel
 http://cdn-01.bonus-tv.ru:80/tvm_edge/tracks-v1a1/index.m3u8
-#EXTINF:-1 tvg-id="kvartal_tv" group-title="Развлечения",Kvartal TV
+#EXTINF:-1 tvg-id="kvartal_tv" group-title="Развлечения",Квартал ТВ
 https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="kvartal_tv" group-title="Развлечения",Клюква ТВ
+https://klukva.mediacdn.ru/cdn/klukva/tracks-v1a1/rewind-10800.ts.m3u8
 
 #EXTINF:-1 group-title="Спорт",Матч! HD
 https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=0TE_j0StNrZ8H2XrqyCxHA&e=2092679412&scheme=https
@@ -1543,5 +1545,7 @@ http://streaming.astrakhan.ru/telplushd/index.m3u8
 https://bl.rutube.ru/livestream/18eda61a347b781dd765b410133ef33a/index.m3u8?s=hWeiArcGwhOe_Ugzl18mfQ&e=2097592311&scheme=https
 #EXTINF:-1 group-title="Региональные",Овертайм HD
 https://live.overtime26.ru/app/potok/playlist.m3u8
+#EXTINF:-1 group-title="Региональные",ТРК Канал-16 Саров
+http://serv25.vintera.tv:8081/test/k16/playlist.m3u8
 #EXTINF:-1 group-title="Инфо",https://t.me/tv_m3u8
 http://185.102.171.235:80/play/live.php?mac=00:1A:79:B3:25:65&stream=2456345&extension=ts
