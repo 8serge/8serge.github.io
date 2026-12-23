@@ -977,6 +977,8 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_7/variant.m3u8
 #EXTINF:-1 group-title="Детские",JTX Online
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 https://live.jtx-online.ru/memfs/e30ea533-4abf-4a88-91bc-73744ecfd06f.m3u8
+#EXTINF:-1 group-title="Детские",Детский
+http://37.110.246.247:48000/play/a024/index.m3u8
 #EXTINF:-1 group-title="Детские",КАПИТАН ФАНТАСТИКА
 http://line.krishkaz.com:80/peterwanke/5F92DC/1478516
 #EXTINF:-1 tvg-name="V gostyakh u skazki" group-title="Детские",В гостях у сказки HD
