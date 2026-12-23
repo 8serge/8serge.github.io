@@ -1068,6 +1068,8 @@ https://bl.rutube.ru/livestream/76de13007ff82a001f786f148e9fd39a/index.m3u8?s=ny
 http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
 #EXTINF:-1 group-title="Детские",Том и Джерри
 https://rpn3.bozztv.com/dvrfl07/giatv-208314/playlist.m3u8
+#EXTINF:-1 group-title="Детские",Тооку HD
+http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
 #EXTINF:-1 group-title="Детские",Супергерои
 http://109.94.1.3:8080/132/index.m3u8
 #EXTINF:-1 group-title="Детские",Смайл ТВ HD
@@ -1286,7 +1288,8 @@ http://217.113.25.19:6333/play/a039/index.m3u8
 http://185.57.68.33/110/mpegts
 #http://timeshift.arpinet.am/110/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Спорт",Футбол
-https://cdn.rostelekom-cdn.sbs/live/8-wUtvDZ6qBYfosK.m3u8
+https://xusjyfnxpsk.a.trbcdn.net/livemaster/2x3s2_live-jeoolhrj61r.smil/playlist.m3u8
+#https://cdn.rostelekom-cdn.sbs/live/8-wUtvDZ6qBYfosK.m3u8
 #EXTINF:-1 group-title="Спорт",Окко.Футбол HD
 https://cdn.rostelekom-cdn.sbs/live/WM7xb_-gSfWsMKGL.m3u8
 #EXTINF:-1 group-title="Спорт",Окко.Спорт HD
@@ -1313,8 +1316,8 @@ http://dmi3y-tv.online/hls/CH_START_TRIUMFHD720.m3u8
 #http://88.218.242.237:8001/Start_Triumf_HD
 #EXTINF:-1 group-title="Спорт",Старт Баскет
 https://bl.webcaster.pro/media/playlist/free_621d169e5c631c638136df3cb136c5c9/33_68881676/1080p/b32eaae5fbf1d2b8211543566a1d9a78/4914392769.m3u8
-#EXTINF:-1 group-title="Спорт",ТВ Спорт
-http://live-3.otcnet.ru/sportivny/index.m3u8
+#EXTINF:-1 tvg-name="Sportivnii" group-title="Спорт",ТВ Спорт
+
 #EXTINF:-1 tvg-name="Channel LIVE1" group-title="Спорт",БУМ
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Channel_LIVE1.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODQ0OTQ2MywiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk3ODQ0NjYzLCJzZXNzaW9uX2lkIjoiM2ZkZjJmMmU5OGMyMGUzY2IyNGI3OGYyZDUyYTg3NTEiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HQTy5FKDleZbEf379rjm93KddBMR_xwXXo4v5PUxNeI
 #EXTINF:-1 tvg-name="Channel LIVE2" group-title="Спорт",Поединок
