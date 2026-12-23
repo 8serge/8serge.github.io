@@ -1523,3 +1523,5 @@ http://109.94.1.3:8080/25/index.m3u8
 http://streaming.astrakhan.ru/telplushd/index.m3u8
 #EXTINF:-1 group-title="Региональные",Радио Хит Оренбург
 https://bl.rutube.ru/livestream/18eda61a347b781dd765b410133ef33a/index.m3u8?s=hWeiArcGwhOe_Ugzl18mfQ&e=2097592311&scheme=https
+#EXTINF:-1 group-title="Инфо",https://t.me/tv_m3u8
+https://t.me/tv_m3u8
