@@ -1544,4 +1544,4 @@ https://bl.rutube.ru/livestream/18eda61a347b781dd765b410133ef33a/index.m3u8?s=hW
 #EXTINF:-1 group-title="Региональные",Овертайм HD
 https://live.overtime26.ru/app/potok/playlist.m3u8
 #EXTINF:-1 group-title="Инфо",https://t.me/tv_m3u8
-https://t.me/tv_m3u8
+http://185.102.171.235:80/play/live.php?mac=00:1A:79:B3:25:65&stream=2456345&extension=ts
