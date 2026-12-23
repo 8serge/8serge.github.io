@@ -329,6 +329,10 @@ http://176.113.48.221:8986/44
 http://185.229.235.30:8005/udp/225.15.3.205:2345
 #EXTINF:-1 group-title="Кино",Русский роман
 http://vod.tuva.ru/rusroman/index.m3u8
+#EXTINF:-1 group-title="Кино",Русский иллюзион
+http://37.110.246.247:48000/play/a01i/index.m3u8
+#EXTINF:-1 group-title="Кино",Иллюзион+
+http://217.113.25.19:6333/play/a01t/index.m3u8
 #EXTINF:-1 group-title="Кино",Мир сериала
 http://85.117.61.84/mirseriala/index.m3u8
 #EXTINF:-1 tvg-name="Nash kinopokaz HD" group-title="Кино",Наш Кинопоказ
@@ -397,8 +401,6 @@ http://185.121.1.163:8083/Bollywood/index.m3u8
 http://85.117.61.84/tv21/index.m3u8
 #EXTINF:-1 group-title="Кино",Еврокино
 http://178.217.49.14:6001/play/27/index.m3u8
-#EXTINF:-1 group-title="Кино",Иллюзион+
-http://217.113.25.19:6333/play/a01t/index.m3u8
 #EXTINF:-1 group-title="Кино",Scream HD
 http://88.218.242.237:8001/Scream_HD
 #EXTINF:-1 group-title="Кино",Vesna
