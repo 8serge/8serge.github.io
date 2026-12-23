@@ -1117,7 +1117,8 @@ http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Love Nature 4K
 https://cdn.rostelekom-cdn.sbs/live/lg0ffMx-YLU_Y-CQ.m3u8
 #EXTINF:-1 group-title="Развлечения",Curiosity Stream
-http://217.216.179.29:80/live/eg01WH8pMa/73VuiggMAb/1372043.ts
+http://88.218.242.237:8001/Curiosity_Stream_HD
+#http://217.216.179.29:80/live/eg01WH8pMa/73VuiggMAb/1372043.ts
 #EXTINF:-1 group-title="Развлечения",Animal Planet HD
 https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=nWevGBaUk7fUEQJc53phlw&e=2095420797&scheme=https
 #EXTINF:-1 group-title="Развлечения",Discovery Channel HD
@@ -1248,6 +1249,8 @@ http://176.113.48.221:8986/27
 https://cdn.rostelekom-cdn.sbs/live/oEmFdB_kC3LLMPc4.m3u8
 #EXTINF:-1 group-title="Развлечения",Big planet
 http://176.113.48.221:8986/87
+#EXTINF:-1 group-title="Развлечения",Museum 4K
+http://88.218.242.237:8001/museum-4k
 #EXTINF:-1 group-title="Развлечения",Точка отрыва
 http://217.113.25.19:6333/play/a01w/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Здоровое ТВ
