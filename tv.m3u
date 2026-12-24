@@ -401,7 +401,7 @@ http://88.218.242.237:8001/Romance_HD
 #EXTINF:-1 group-title="Кино",9‑1‑1
 http://88.218.242.237:8001/Suspense_HD
 #EXTINF:-1 group-title="Кино",Plan_B HD
-https://cdn.rostelekom-cdn.sbs/live/R8y1dr67XWa-jDM-.m3u8
+
 #EXTINF:-1 group-title="Кино",Star Cinema
 https://edge-fast.evrideo.tv/4e160454-ffee-4efc-beb6-a141b0343f51_0_HLS/manifest.m3u8
 #EXTINF:-1 group-title="Кино",Star Family
@@ -530,205 +530,6 @@ https://stream.smotrim.ru/hls3/fasttv09/playlist_2.m3u8
 https://tvoetv.space/tvoetv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/85hJM1pk/Tvoe-TV-Umor.png" tvg-id="tvoetv-humor" group-title="Развлечения",Твоё ТВ HD Юмор
 https://tvoetv.space/tvoetv_humor/index.m3u8
-
-#EXTINF:-1 tvg-name="ANTENNA Криминальная Россия" group-title="Кинозалы",ANTENNA Криминальная Россия
-https://tv.antenna-tv.com/api/tv/v1/go/antenna-kriminalnaya-rossiya.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Кинохит" group-title="Кинозалы",ANTENNA Кинохит
-https://cdn.rostelekom-cdn.sbs/live/vlCdeFc0z42zLAnB.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Фантастика" group-title="Кинозалы",ANTENNA Фантастика
-https://cdn.rostelekom-cdn.sbs/live/Xrwk9jYYFhkdyZ-b.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Премьера" group-title="Кинозалы",ANTENNA Премьера
-https://cdn.rostelekom-cdn.sbs/live/blgXzlniUkYlfwlQ.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Комедии" group-title="Кинозалы",ANTENNA Комедии
-https://cdn.rostelekom-cdn.sbs/live/fulUev5UY2h8pgZ4.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Советские комедии" group-title="Кинозалы",ANTENNA Советские комедии
-https://cdn.rostelekom-cdn.sbs/live/domc4vNAQiOkVADH.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Ужасы" group-title="Кинозалы",ANTENNA Ужасы
-https://cdn.rostelekom-cdn.sbs/live/vNLXm8BQ5Lq4qcg3.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Триллер" group-title="Кинозалы",ANTENNA Триллер
-https://cdn.rostelekom-cdn.sbs/live/JbQT8T_1v3dno78r.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Советское кино" group-title="Кинозалы",ANTENNA Советское кино
-https://cdn.rostelekom-cdn.sbs/live/WpPgqMhlr3kbcAGQ.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Боевики" group-title="Кинозалы",ANTENNA Боевики
-https://cdn.rostelekom-cdn.sbs/live/CMKKP68lAWh5vJ0k.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Советские детективы" group-title="Кинозалы",ANTENNA Советские детективы
-https://cdn.rostelekom-cdn.sbs/live/Mu1sKSmeLWTlhHgh.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Вестерны" group-title="Кинозалы",ANTENNA Вестерны
-https://cdn.rostelekom-cdn.sbs/live/WfHMrT0ALgT-ODew.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Приключения" group-title="Кинозалы",ANTENNA Приключения
-https://cdn.rostelekom-cdn.sbs/live/RhrC3m8SabgHdSo4.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Российское кино" group-title="Кинозалы",ANTENNA Российское кино
-https://cdn.rostelekom-cdn.sbs/live/LZfshuxUjPBZRNC7.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Космос и будущее" group-title="Кинозалы",ANTENNA Космос и будущее
-https://cdn.rostelekom-cdn.sbs/live/azmF52GgMUXXWtCe.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Фэнтези" group-title="Кинозалы",ANTENNA Фэнтези
-https://cdn.rostelekom-cdn.sbs/live/Yngjiy8_8j-8LHOM.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Великая Отечес" group-title="Кинозалы",ANTENNA Великая Отечественная
-https://cdn.rostelekom-cdn.sbs/live/oRkeL0SqJ1e9SL2a.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Военные" group-title="Кинозалы",ANTENNA Военные
-https://cdn.rostelekom-cdn.sbs/live/sdJrputVIdMnllYB.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Кино 80" group-title="Кинозалы",ANTENNA Кино 80-х
-https://cdn.rostelekom-cdn.sbs/live/2VUsBXNQtNI-d8c-.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Комедии ужасов" group-title="Кинозалы",ANTENNA Комедии ужасов
-https://cdn.rostelekom-cdn.sbs/live/j1kN3vNrmxTqrEe-.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Сказки" group-title="Кинозалы",ANTENNA Сказки
-https://cdn.rostelekom-cdn.sbs/live/us9v4q142PZGCnxk.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Новинки" group-title="Кинозалы",ANTENNA Новинки
-https://cdn.rostelekom-cdn.sbs/live/ekBH31eCvkWqd2xB.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Фильмы" group-title="Кинозалы",ANTENNA Фильмы-катастрофы
-https://cdn.rostelekom-cdn.sbs/live/wV5PrWCmXS3Z0390.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Детективы" group-title="Кинозалы",ANTENNA Детективы
-https://cdn.rostelekom-cdn.sbs/live/ZnV9HiwF6L66cE0z.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Боевые искусс" group-title="Кинозалы",ANTENNA Боевые искусства
-https://cdn.rostelekom-cdn.sbs/live/CrcxkQfy9VYVDojF.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Мультфильмы" group-title="Кинозалы",ANTENNA Мультфильмы
-https://cdn.rostelekom-cdn.sbs/live/-r4tCWVkzXrXLvfm.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Новогоднее кино" group-title="Кинозалы",ANTENNA Новогоднее кино
-https://cdn.rostelekom-cdn.sbs/live/yuQ8pNzm2sdXqcw-.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Высокий рейтинг" group-title="Кинозалы",ANTENNA Высокий рейтинг
-https://cdn.rostelekom-cdn.sbs/live/DXtnYCS6ncFUaeTa.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Монстры и зомби" group-title="Кинозалы",ANTENNA Монстры и зомби
-https://cdn.rostelekom-cdn.sbs/live/pBn8BBA05KpFPT94.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Выживание" group-title="Кинозалы",ANTENNA Выживание
-https://cdn.rostelekom-cdn.sbs/live/xZPglW7GH2fhGRDo.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Ретро" group-title="Кинозалы",ANTENNA Ретро
-https://cdn.rostelekom-cdn.sbs/live/WLKr_7gbwKP3t_7j.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Мафия и гангстеры" group-title="Кинозалы",ANTENNA Мафия и гангстеры
-https://cdn.rostelekom-cdn.sbs/live/FMTy8anzIGArGEwN.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Кино 2000" group-title="Кинозалы",ANTENNA Кино 2000-х
-https://cdn.rostelekom-cdn.sbs/live/QSvoOrAv3KLqD8GU.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Аморал" group-title="Кинозалы",ANTENNA Аморал
-https://cdn.rostelekom-cdn.sbs/live/ZFmUHaOqAYWPX2hX.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Мелодрамы" group-title="Кинозалы",ANTENNA Мелодрамы
-https://cdn.rostelekom-cdn.sbs/live/JEemcShZ_L4YPU28.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Корейское кино" group-title="Кинозалы",ANTENNA Корейское кино
-https://cdn.rostelekom-cdn.sbs/live/WyBTFKR2TZ1S6hHu.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Мистика" group-title="Кинозалы",ANTENNA Мистика
-https://cdn.rostelekom-cdn.sbs/live/WS2PIRGjmMZ9Vr0j.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Детское кино" group-title="Кинозалы",ANTENNA Детское кино
-https://cdn.rostelekom-cdn.sbs/live/6mP3MMInozvddVyn.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Тюрьма и побег" group-title="Кинозалы",ANTENNA Тюрьма и побег
-https://cdn.rostelekom-cdn.sbs/live/ZKrUG_fPBNKzZflp.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Криминал" group-title="Кинозалы",ANTENNA Криминал
-https://cdn.rostelekom-cdn.sbs/live/CblY04LUmjiCVTUU.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Комедийные боевики" group-title="Кинозалы",ANTENNA Комедийные боевики
-https://cdn.rostelekom-cdn.sbs/live/eqRusWOAUBB1_NWm.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Кино 70" group-title="Кинозалы",ANTENNA Кино 70-х
-https://cdn.rostelekom-cdn.sbs/live/tAZfknkEExk-URjh.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Индийское кино" group-title="Кинозалы",ANTENNA Индийское кино
-https://cdn.rostelekom-cdn.sbs/live/Q_s6CWr1JxeynUMQ.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Эпосы и легенды" group-title="Кинозалы",ANTENNA Эпосы и легенды
-https://cdn.rostelekom-cdn.sbs/live/edHuPooVHrTMBQ1H.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Для всей семьи" group-title="Кинозалы",ANTENNA Для всей семьи
-https://cdn.rostelekom-cdn.sbs/live/dDWgD8OT2gT5bNFd.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Российские комедии" group-title="Кинозалы",ANTENNA Российские комедии
-https://cdn.rostelekom-cdn.sbs/live/7iXHaVQsyyJhr9-G.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Ограбления" group-title="Кинозалы",ANTENNA Ограбления
-https://cdn.rostelekom-cdn.sbs/live/jkO6eZS4UKe4QdGc.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Супергерои" group-title="Кинозалы",ANTENNA Супергерои
-https://cdn.rostelekom-cdn.sbs/live/-CUgiaZxbAk2eMY6.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Семейные комедии" group-title="Кинозалы",ANTENNA Семейные комедии
-https://cdn.rostelekom-cdn.sbs/live/T8OKfQwINewbGqRU.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Психологические триллеры" group-title="Кинозалы",ANTENNA Психологические триллеры
-https://cdn.rostelekom-cdn.sbs/live/Lk2hIPauD5eKfXeO.m3u8
-#EXTINF:-1 tvg-name="ANTENNA История" group-title="Кинозалы",ANTENNA История
-https://cdn.rostelekom-cdn.sbs/live/vHPXc8aYGAWd33yP.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Китай и Гонконг" group-title="Кинозалы",ANTENNA Китай и Гонконг
-https://cdn.rostelekom-cdn.sbs/live/-059wHY_1WOt23Hz.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Шпионское кино" group-title="Кинозалы",ANTENNA Шпионское кино
-https://cdn.rostelekom-cdn.sbs/live/_YtXN3-Jku7jxc7I.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Азиатские ужасы" group-title="Кинозалы",ANTENNA Азиатские ужасы
-https://cdn.rostelekom-cdn.sbs/live/OujBUSyaDMvp75iX.m3u8
-#EXTINF:-1 tvg-name="ANTENNA По реальным событиям" group-title="Кинозалы",ANTENNA По реальным событиям
-https://cdn.rostelekom-cdn.sbs/live/SIz08uzDlMjJPedV.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Немецкое кино" group-title="Кинозалы",ANTENNA Немецкое кино
-https://cdn.rostelekom-cdn.sbs/live/s9iV0d-Vf9d6e9iB.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Криминальные комедии" group-title="Кинозалы",ANTENNA Криминальные комедии
-https://cdn.rostelekom-cdn.sbs/live/dipArnHaeCKd8TPZ.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Мюзиклы" group-title="Кинозалы",ANTENNA Мюзиклы
-https://cdn.rostelekom-cdn.sbs/live/eyFP6Y3sdY_TJNlY.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Женское кино" group-title="Кинозалы",ANTENNA Женское кино
-https://cdn.rostelekom-cdn.sbs/live/8hUqzAFgTPxzOUkp.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Аниме" group-title="Кинозалы",ANTENNA Аниме
-https://cdn.rostelekom-cdn.sbs/live/YqX-FM8rUvwU2VlQ.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Азиатские боевики" group-title="Кинозалы",ANTENNA Азиатские боевики
-https://cdn.rostelekom-cdn.sbs/live/58lpE2GiC6ZWM3yy.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Скандинавское кино" group-title="Кинозалы",ANTENNA Скандинавское кино
-https://cdn.rostelekom-cdn.sbs/live/GtghG7VnSzM7V7Z9.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Экранизации" group-title="Кинозалы",ANTENNA Экранизации
-https://cdn.rostelekom-cdn.sbs/live/RKRtUzNTeLbBIDK0.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Романтические комедии" group-title="Кинозалы",ANTENNA Романтические комедии
-https://cdn.rostelekom-cdn.sbs/live/SUeT4Qb4B7M7f7V6.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Восточная Европа" group-title="Кинозалы",ANTENNA Восточная Европа
-https://cdn.rostelekom-cdn.sbs/live/kR1RNwXvfnHbMGYu.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Нуар" group-title="Кинозалы",ANTENNA Нуар
-https://cdn.rostelekom-cdn.sbs/live/0dbJO3wR2aIuo8jv.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Голливудская классика" group-title="Кинозалы",ANTENNA Голливудская классика
-https://cdn.rostelekom-cdn.sbs/live/LJDBtZavTq8dS7k1.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Подростковое кино" group-title="Кинозалы",ANTENNA Подростковое кино
-https://cdn.rostelekom-cdn.sbs/live/3_8dB72wVD2pM0Vs.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Японское кино" group-title="Кинозалы",ANTENNA Японское кино
-https://cdn.rostelekom-cdn.sbs/live/8UizFF0QDAC0bKDj.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Про животных" group-title="Кинозалы",ANTENNA Про животных
-https://cdn.rostelekom-cdn.sbs/live/vSMGN-JbHZyBG2wN.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Канада и Австралия" group-title="Кинозалы",ANTENNA Канада и Австралия
-https://cdn.rostelekom-cdn.sbs/live/K0Mk0PuEAMtXfy4A.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Турецкое кино" group-title="Кинозалы",ANTENNA Турецкое кино
-https://cdn.rostelekom-cdn.sbs/live/LYP3Mho9L9ISMRvB.m3u8
-#EXTINF:-1 tvg-name="КАДР Боевик" group-title="Кинозалы",КАДР Боевик
-https://cdn.rostelekom-cdn.sbs/live/g-AGw2EP4OvsbEou.m3u8
-#EXTINF:-1 tvg-name="КАДР Фантастика" group-title="Кинозалы",КАДР Фантастика
-https://cdn.rostelekom-cdn.sbs/live/QtqfbskitISRp7bq.m3u8
-#EXTINF:-1 tvg-name="КАДР Новинки" group-title="Кинозалы",КАДР Новинки
-https://cdn.rostelekom-cdn.sbs/live/2FiHZSrR7-ZBhbXY.m3u8
-#EXTINF:-1 tvg-name="КАДР Ужасы" group-title="Кинозалы",КАДР Ужасы
-https://cdn.rostelekom-cdn.sbs/live/bIEbmHHBLl-T1ZqE.m3u8
-#EXTINF:-1 tvg-name="КАДР Приключения" group-title="Кинозалы",КАДР Приключения
-https://cdn.rostelekom-cdn.sbs/live/a4nhRo601Xc9LTio.m3u8
-#EXTINF:-1 tvg-name="КАДР Кино" group-title="Кинозалы",КАДР Кино
-https://cdn.rostelekom-cdn.sbs/live/MXeF9XHjcpR-b1NV.m3u8
-#EXTINF:-1 tvg-name="КАДР Комедия" group-title="Кинозалы",КАДР Комедия
-https://cdn.rostelekom-cdn.sbs/live/ngm5wF1ZWgcXuNwH.m3u8
-#EXTINF:-1 tvg-name="КАДР Хиты" group-title="Кинозалы",КАДР Хиты
-https://cdn.rostelekom-cdn.sbs/live/XEbEJPmDzFb-Y_wb.m3u8
-#EXTINF:-1 tvg-name="КАДР Триллер" group-title="Кинозалы",КАДР Триллер
-https://cdn.rostelekom-cdn.sbs/live/zPWW-tJa4ZswhxBB.m3u8
-#EXTINF:-1 tvg-name="КАДР Советское" group-title="Кинозалы",КАДР Советское
-https://cdn.rostelekom-cdn.sbs/live/ZJtWrG_0YpWHEuHL.m3u8
-#EXTINF:-1 tvg-name="КАДР Артхаус" group-title="Кинозалы",КАДР Артхаус
-https://cdn.rostelekom-cdn.sbs/live/UeRhPdXlAB7OM36F.m3u8
-#EXTINF:-1 tvg-name="КАДР Военное" group-title="Кинозалы",КАДР Военное
-https://cdn.rostelekom-cdn.sbs/live/R8occPdE7CEEjtkk.m3u8
-#EXTINF:-1 tvg-name="КАДР Детектив" group-title="Кинозалы",КАДР Детектив
-https://cdn.rostelekom-cdn.sbs/live/r7JoSXLI8TOQ6Bb7.m3u8
-#EXTINF:-1 tvg-name="КАДР Мелодрама" group-title="Кинозалы",КАДР Мелодрама
-https://cdn.rostelekom-cdn.sbs/live/U_txZyiVkcKvOZf0.m3u8
-#EXTINF:-1 tvg-name="КАДР История" group-title="Кинозалы",КАДР История
-https://cdn.rostelekom-cdn.sbs/live/Y6NZxDBnRmUx4fBF.m3u8
-#EXTINF:-1 tvg-name="КАДР Родное" group-title="Кинозалы",КАДР Родное
-https://cdn.rostelekom-cdn.sbs/live/gzTbuM_MKizPhfcY.m3u8
-#EXTINF:-1 tvg-name="КАДР Наука" group-title="Кинозалы",КАДР Наука
-https://cdn.rostelekom-cdn.sbs/live/rCOSD0VJIkdUJ4nT.m3u8
-#EXTINF:-1 tvg-name="КАДР Мульт" group-title="Кинозалы",КАДР Мульт
-https://cdn.rostelekom-cdn.sbs/live/dlN9b_zc19rseebl.m3u8
-#EXTINF:-1 tvg-name="КАДР Мир" group-title="Кинозалы",КАДР Мир
-https://cdn.rostelekom-cdn.sbs/live/PozL8HU5hRm1BjRO.m3u8
-#EXTINF:-1 tvg-name="КАДР Болливуд" group-title="Кинозалы",КАДР Болливуд
-https://cdn.rostelekom-cdn.sbs/live/nAjzY9oU_iaK0f-O.m3u8
-#EXTINF:-1 tvg-name="КАДР Культ" group-title="Кинозалы",КАДР Культ
-https://cdn.rostelekom-cdn.sbs/live/XJE3BoDscreUSPxe.m3u8
-#EXTINF:-1 tvg-name="КАДР Природа" group-title="Кинозалы",КАДР Природа
-https://cdn.rostelekom-cdn.sbs/live/QzcDFXHhtPebhHXK.m3u8
-#EXTINF:-1 tvg-name="КАДР Аниме" group-title="Кинозалы",КАДР Аниме
-https://cdn.rostelekom-cdn.sbs/live/ZcHe7l63n90R1azw.m3u8
-#EXTINF:-1 tvg-name="КАДР Док" group-title="Кинозалы",КАДР Док
-https://cdn.rostelekom-cdn.sbs/live/OtK5b_57Vk63gtD0.m3u8
-#EXTINF:-1 tvg-name="КАДР Турция" group-title="Кинозалы",КАДР Турция
-https://cdn.rostelekom-cdn.sbs/live/m3IieUUvE3aW-r-H.m3u8
-#EXTINF:-1 tvg-name="КАДР Семья" group-title="Кинозалы",КАДР Семья
-https://cdn.rostelekom-cdn.sbs/live/HyZZmNF3BeFwF6D1.m3u8
-#EXTINF:-1 tvg-name="КАДР Малыши" group-title="Кинозалы",КАДР Малыши
-https://cdn.rostelekom-cdn.sbs/live/josLlRgte3-zuymS.m3u8
 
 #EXTINF:-1 group-title="Кинозалы" tvg-logo="https://i.ibb.co/qyZkQb0/image-1.png",Сити Эдем - КиноКлассика
 https://cityeden.catcast.tv/content/34185/index.m3u8
@@ -1073,7 +874,7 @@ https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=Km
 #EXTINF:-1 group-title="Развлечения",Охота и рыбалка
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Диалоги о рыбалке
-https://cdn.rostelekom-cdn.sbs/live/nrTL-3SSnrVf3SyM.m3u8
+
 #EXTINF:-1 group-title="Развлечения",Дикая Охота
 http://217.113.25.19:6333/play/a03x/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Дикая Рыбалка
@@ -1089,7 +890,7 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=HD_Anim_Fam.m3u8
 #EXTINF:-1 group-title="Развлечения",Аква ТВ
 http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Love Nature 4K
-https://cdn.rostelekom-cdn.sbs/live/lg0ffMx-YLU_Y-CQ.m3u8
+
 #EXTINF:-1 group-title="Развлечения",Curiosity Stream
 http://88.218.242.237:8001/Curiosity_Stream_HD
 #EXTINF:-1 group-title="Развлечения",Animal Planet HD
@@ -1146,7 +947,7 @@ http://stitch.teletarget.ru/vintera/terra/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Тайна ТВ
 https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=2EqBC0Fmi6AFe1SfsrjO7w&e=2093171276&scheme=https
 #EXTINF:-1 tvg-name="Тайны Галактики" group-title="Развлечения",Тайны Галактики
-https://cdn.rostelekom-cdn.sbs/live/tvPxAjyTALhquDV1.m3u8
+https://str2.tvcom.uz/134/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 tvg-name="Nauchpop HD" group-title="Развлечения",VHS-ка Научпоп HD
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Nauchpop_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODcwOTkxNiwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MTA1MTE2LCJzZXNzaW9uX2lkIjoiOTZhNzBhZWU3NTk5Zjc2ZTg4YTA5ZWUzMzlmZWYxYzkiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.snFzDHvvgmvZLxWh-yZsJfEZOYdIkyCs5S5txuSfxSA
 #EXTINF:-1 tvg-name="OCEAN TV" group-title="Развлечения",Океан HD
@@ -1212,7 +1013,7 @@ http://176.113.48.221:8986/27
 #EXTINF:-1 group-title="Развлечения",Ultra 4K Extreme
 
 #EXTINF:-1 group-title="Развлечения",Nautical Channel
-https://cdn.rostelekom-cdn.sbs/live/oEmFdB_kC3LLMPc4.m3u8
+
 #EXTINF:-1 group-title="Развлечения",Big planet
 http://176.113.48.221:8986/87
 #EXTINF:-1 group-title="Развлечения",Museum 4K
@@ -1253,7 +1054,6 @@ http://185.57.68.33/110/mpegts
 #http://timeshift.arpinet.am/110/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Спорт",Футбол
 https://xusjyfnxpsk.a.trbcdn.net/livemaster/2x3s2_live-jeoolhrj61r.smil/playlist.m3u8
-#https://cdn.rostelekom-cdn.sbs/live/8-wUtvDZ6qBYfosK.m3u8
 #EXTINF:-1 group-title="Спорт",Окко.Футбол HD
 https://cdn.rostelekom-cdn.sbs/live/WM7xb_-gSfWsMKGL.m3u8
 #EXTINF:-1 group-title="Спорт",Окко.Спорт HD
@@ -1297,7 +1097,7 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Futbolnyy_HD.m3u
 #EXTINF:-1 tvg-name="Volleyball HD" group-title="Спорт",Волейбол
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Volleyball_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODcwOTkxNiwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MTA1MTE2LCJzZXNzaW9uX2lkIjoiOTZhNzBhZWU3NTk5Zjc2ZTg4YTA5ZWUzMzlmZWYxYzkiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.snFzDHvvgmvZLxWh-yZsJfEZOYdIkyCs5S5txuSfxSA
 #EXTINF:-1 group-title="Спорт",KHL Prime
-https://cdn.rostelekom-cdn.sbs/live/0a27_704pyJdt4rd.m3u8
+http://203.215.180.201:9001/play/a05b
 #EXTINF:-1 group-title="Спорт",KHL
 http://85.117.61.84/khl/index.m3u8
 #EXTINF:-1 group-title="Спорт",Астрахань.Ru Sport
