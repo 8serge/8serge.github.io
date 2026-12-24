@@ -406,6 +406,8 @@ https://cdn.rostelekom-cdn.sbs/live/R8y1dr67XWa-jDM-.m3u8
 https://edge-fast.evrideo.tv/4e160454-ffee-4efc-beb6-a141b0343f51_0_HLS/manifest.m3u8
 #EXTINF:-1 group-title="Кино",Star Family
 
+#EXTINF:-1 group-title="Кино",Scream HD
+http://88.218.242.237:8001/Scream_HD
 #EXTINF:-1 tvg-name="Dorama" group-title="Кино",Дорама
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Dorama.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODQ0OTQ2MywiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk3ODQ0NjYzLCJzZXNzaW9uX2lkIjoiM2ZkZjJmMmU5OGMyMGUzY2IyNGI3OGYyZDUyYTg3NTEiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HQTy5FKDleZbEf379rjm93KddBMR_xwXXo4v5PUxNeI
 #EXTINF:-1 tvg-name="Kinojam 1" group-title="Кино",KinoJam 1
