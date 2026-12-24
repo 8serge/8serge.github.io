@@ -1078,7 +1078,7 @@ http://217.113.25.19:6333/play/a03x/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Дикая Рыбалка
 http://217.113.25.19:6333/play/a03w/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Дикий
-https://cdn.rostelekom-cdn.sbs/live/7uFkyJz4wlEUeRXg.m3u8
+http://176.113.48.221:8986/80
 #EXTINF:-1 group-title="Развлечения",Кто Куда
 
 #EXTINF:-1 tvg-name="MyStihiya" group-title="Развлечения",Моя стихия
