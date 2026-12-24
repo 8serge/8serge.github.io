@@ -864,6 +864,8 @@ https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtL
 https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3915.m3u8
 #EXTINF:-1 group-title="Кинозалы" tvg-logo="https://light.tvp.pp.ru/picons/41b389b25e6a29309d30124b61876231007a64eddcc5b12ce37eeac0bed3833d.png",IPTVPLAY УЖАСТИК HD
 https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3916.m3u8
+#EXTINF:-1 group-title="Кинозалы",FAN Эксклюзив
+http://176.113.48.221:8986/141
 
 #EXTINF:-1 group-title="Кинозалы",Киножелезо
 https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=gMBYxSllxsSYVvLG71o4eg&e=2066519765&scheme=https
