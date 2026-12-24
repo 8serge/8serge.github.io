@@ -1008,8 +1008,6 @@ http://217.113.25.19:6333/play/a03y/index.m3u8
 https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 #EXTINF:-1 tvg-name="HD Russkiy Extreme" group-title="Развлечения",Русский экстрим
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=HD_Russkiy_Extreme.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODcwOTkxNiwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MTA1MTE2LCJzZXNzaW9uX2lkIjoiOTZhNzBhZWU3NTk5Zjc2ZTg4YTA5ZWUzMzlmZWYxYzkiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.snFzDHvvgmvZLxWh-yZsJfEZOYdIkyCs5S5txuSfxSA
-#EXTINF:-1 group-title="Развлечения",Extreme Sports
-http://176.113.48.221:8986/27
 #EXTINF:-1 group-title="Развлечения",Ultra 4K Extreme
 
 #EXTINF:-1 group-title="Развлечения",Nautical Channel
@@ -1055,11 +1053,11 @@ http://185.57.68.33/110/mpegts
 #EXTINF:-1 group-title="Спорт",Футбол
 https://xusjyfnxpsk.a.trbcdn.net/livemaster/2x3s2_live-jeoolhrj61r.smil/playlist.m3u8
 #EXTINF:-1 group-title="Спорт",Окко.Футбол HD
-https://cdn.rostelekom-cdn.sbs/live/WM7xb_-gSfWsMKGL.m3u8
+
 #EXTINF:-1 group-title="Спорт",Окко.Спорт HD
 
 #EXTINF:-1 group-title="Спорт",Окко.Прайм Спорт HD
-https://cdn.rostelekom-cdn.sbs/live/Ay-_8Gy92G2EkRTU.m3u8
+
 #EXTINF:-1 group-title="Спорт",Окко.Чемпионат
 
 #EXTINF:-1 group-title="Спорт",Eurosport 1 HD
@@ -1072,6 +1070,8 @@ https://str5.tvcom.uz/107/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 http://217.113.25.19:6333/play/a03h/index.m3u8
 #EXTINF:-1 group-title="Спорт",FightBox HD
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
+#EXTINF:-1 group-title="Спорт",Extreme Sports
+http://176.113.48.221:8986/27
 #EXTINF:-1 tvg-name="Start" group-title="Спорт",Старт
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Start.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODcwOTkxNiwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MTA1MTE2LCJzZXNzaW9uX2lkIjoiOTZhNzBhZWU3NTk5Zjc2ZTg4YTA5ZWUzMzlmZWYxYzkiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.snFzDHvvgmvZLxWh-yZsJfEZOYdIkyCs5S5txuSfxSA
 #EXTINF:-1 group-title="Спорт",Старт Триумф
