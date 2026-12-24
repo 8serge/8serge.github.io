@@ -731,25 +731,12 @@ https://bl.rutube.ru/livestream/3abeb7577fd38ac4b8130bb8e03418f2/index.m3u8?s=qu
 https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=-10_k3XK4XPBySAB9gVv2g&e=2092679192&scheme=https
 
 #EXTINF:-1 tvg-id="BOXPremiere4K" group-title="Кинозалы",BOX Premiere 4K
-http://195.189.60.33:54322/BOXPremiere4K/index.m3u8
-#http://195.189.60.33:54322/a002/index.m3u8
-#EXTINF:-1 tvg-id="BOXRemast" group-title="Кинозалы",BOX Remaster
-http://195.189.60.33:54322/BOXRemast/index.m3u8
-#EXTINF:-1 tvg-id="BOXSERIAL4K" group-title="Кинозалы",BOX SERIAL 4K
-http://195.189.60.33:54322/BOXSERIAL4K/index.m3u8
-#EXTINF:-1 tvg-id="YossoTV4K" group-title="Кинозалы",YossoTV 4K
-http://195.189.60.33:54322/YossoTV4K/index.m3u8
-#EXTINF:-1 tvg-id="YossoTV4KHDR" group-title="Кинозалы",Yosso TV 4K HDR
-http://195.189.60.33:54322/YossoTV4KHDR/index.m3u8
-#EXTINF:-1 tvg-id="YossoSSSR4K" group-title="Кинозалы",Yosso TV Советские Фильмы 4K
-http://195.189.60.33:54322/YossoSSSR4K/index.m3u8
-#EXTINF:-1 tvg-id="c5_1" group-title="Кинозалы",BCU Ultra 4K
-http://195.189.60.33:54322/c5_1/index.m3u8
-#http://195.189.60.33:54322/a004/index.m3u8
-#EXTINF:-1 tvg-id="a001" group-title="Кинозалы",BCU Premiere Ultra 4K
+http://195.189.60.33:54322/a002/index.m3u8
+#EXTINF:-1 tvg-id="c5_1" group-title="Кинозалы",BCU Ultra 4K HDR
+http://195.189.60.33:54322/a004/index.m3u8
+#http://195.189.60.33:54322/c5_1/index.m3u8
+#EXTINF:-1 tvg-id="a001" group-title="Кинозалы",BCU Premiere Ultra 4K HDR
 http://195.189.60.33:54322/a001/index.m3u8
-#EXTINF:-1 tvg-id="CINEMAUHD" group-title="Кинозалы",CINEMA UHD
-http://195.189.60.33:54322/CINEMAUHD/index.m3u8
 #EXTINF:-1 group-title="Кинозалы",4ever Drama
 http://195.189.60.252:13012/play/s918/index.m3u8
 #EXTINF:-1 group-title="Кинозалы",4ever Theater
@@ -944,7 +931,7 @@ http://176.113.48.221:8986/98
 #EXTINF:-1 tvg-name="The Explorers" group-title="Развлечения",The Explorers
 http://88.218.242.237:8001/The_Explorers_HD
 #EXTINF:-1 tvg-logo="http://peaktv.su/img/logos/poznanie/travel-xp-hd.png" group-title="Развлечения",TravelXP HD
-http://195.189.60.33:54322/TravelXP4K/index.m3u8
+
 #EXTINF:-1 tvg-name="History HD" group-title="Развлечения",History HD
 
 #EXTINF:-1 tvg-name="History 2 HD" group-title="Развлечения",H2 HD
