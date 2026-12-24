@@ -994,9 +994,9 @@ https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=Vs
 #EXTINF:-1 tvg-name="Cartoonito" group-title="Детские",Cartoonito
 http://timeshift.arpinet.am/171/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Nicktoons" group-title="Детские",Nicktoons
-
+https://str5.tvcom.uz/247/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 tvg-name="Nick Jr." group-title="Детские",Nick Jr.
-
+https://str2.tvcom.uz/246/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 tvg-name="Multilandiya" group-title="Детские",Мультиландия
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Multilandiya.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODcwOTkxNiwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MTA1MTE2LCJzZXNzaW9uX2lkIjoiOTZhNzBhZWU3NTk5Zjc2ZTg4YTA5ZWUzMzlmZWYxYzkiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.snFzDHvvgmvZLxWh-yZsJfEZOYdIkyCs5S5txuSfxSA
 #EXTINF:-1 group-title="Детские",Da Vinci
@@ -1267,7 +1267,7 @@ http://62.89.17.130:4451/play/a01d/index.m3u8
 #EXTINF:-1 group-title="Спорт",Eurosport 2 HD
 http://62.89.17.130:4451/play/a01m/index.m3u8
 #EXTINF:-1 group-title="Спорт",viju+ Viasat Sport HD
-https://cdn.rostelekom-cdn.sbs/live/vjIhPTzCibUgJonA.m3u8
+https://str5.tvcom.uz/107/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="Спорт",Бокс ТВ
 http://217.113.25.19:6333/play/a03h/index.m3u8
 #EXTINF:-1 group-title="Спорт",FightBox HD
@@ -1303,9 +1303,9 @@ http://85.117.61.84/khl/index.m3u8
 #EXTINF:-1 group-title="Спорт",Астрахань.Ru Sport
 https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
 #EXTINF:-1 group-title="Спорт",Setanta Sports 1
-https://cdn.rostelekom-cdn.sbs/live/6NHvu4jEjKEUwVsZ.m3u8
+https://str5.tvcom.uz/94/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="Спорт",Setanta Sports 2
-https://cdn.rostelekom-cdn.sbs/live/V8q__taw0z-Txd1p.m3u8
+https://str2.tvcom.uz/95/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="Спорт",Setanta Sports 3
 http://85.117.61.84/setanta3/index.m3u8
 #EXTINF:-1 group-title="Спорт",Sky Sports Premier League HD UK
