@@ -442,6 +442,10 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Nashe_Muzhskoe_H
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=VHSka_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODcwOTkxNiwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MTA1MTE2LCJzZXNzaW9uX2lkIjoiOTZhNzBhZWU3NTk5Zjc2ZTg4YTA5ZWUzMzlmZWYxYzkiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.snFzDHvvgmvZLxWh-yZsJfEZOYdIkyCs5S5txuSfxSA
 #EXTINF:-1 tvg-name="VHS Serial HD" group-title="Кино",VHS-ка Сериал HD
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=VHS_Serial_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODcwOTkxNiwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MTA1MTE2LCJzZXNzaW9uX2lkIjoiOTZhNzBhZWU3NTk5Zjc2ZTg4YTA5ZWUzMzlmZWYxYzkiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.snFzDHvvgmvZLxWh-yZsJfEZOYdIkyCs5S5txuSfxSA
+#EXTINF:-1 tvg-name="FAN-HD" group-title="Кинозалы",FAN HD
+
+#EXTINF:-1 group-title="Кинозалы",FAN Эксклюзив
+http://176.113.48.221:8986/141
 
 #EXTINF:-1 tvg-name="Kinozal 1" group-title="Кинозалы",Шерлок Холмс и доктор Ватсон
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Kinozal_1.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODcwOTkxNiwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MTA1MTE2LCJzZXNzaW9uX2lkIjoiOTZhNzBhZWU3NTk5Zjc2ZTg4YTA5ZWUzMzlmZWYxYzkiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.snFzDHvvgmvZLxWh-yZsJfEZOYdIkyCs5S5txuSfxSA
@@ -864,8 +868,6 @@ https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtL
 https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3915.m3u8
 #EXTINF:-1 group-title="Кинозалы" tvg-logo="https://light.tvp.pp.ru/picons/41b389b25e6a29309d30124b61876231007a64eddcc5b12ce37eeac0bed3833d.png",IPTVPLAY УЖАСТИК HD
 https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3916.m3u8
-#EXTINF:-1 group-title="Кинозалы",FAN Эксклюзив
-http://176.113.48.221:8986/141
 
 #EXTINF:-1 group-title="Кинозалы",Киножелезо
 https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=gMBYxSllxsSYVvLG71o4eg&e=2066519765&scheme=https
