@@ -80,11 +80,11 @@ https://bl.rutube.ru/livestream/d14fcf59cb7d07a26c48ebc8c6565f44/index.m3u8?s=v9
 #EXTINF:-1 group-title="Информационные",Euronews
 http://217.113.25.19:6333/play/a03z/index.m3u8
 #EXTINF:-1 group-title="Информационные",France 24
-http://144.64.90.239:8004/play/a02j/index.m3u8
+
 #EXTINF:-1 group-title="Информационные",BBC
 http://85.117.61.84/bbc/index.m3u8
 #EXTINF:1 group-title="Информационные",CNN
-http://144.64.90.239:8004/play/a02k/index.m3u8
+
 #EXTINF:1 group-title="Информационные",DW
 
 #EXTINF:-1 group-title="Общественные",Россия К
