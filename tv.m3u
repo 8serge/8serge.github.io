@@ -1123,15 +1123,6 @@ http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/10284.ts
 #EXTINF:-1 group-title="Спорт",Setanta Sports 3
 http://85.117.61.84/setanta3/index.m3u8
 
-#EXTINF:-1 group-title="Спорт",SPORT 4 RU
-http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/171221.ts
-#EXTINF:-1 group-title="Спорт",SPORT 3 RU
-http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/171220.ts
-#EXTINF:-1 group-title="Спорт",SPORT 2 RU
-http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/171219.ts
-#EXTINF:-1 group-title="Спорт",SPORT 1 RU
-http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/171218.ts
-
 #EXTINF:-1 group-title="Спорт",Sky Sports Premier League HD UK
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=KOtJhtbR-CN1U6hKRgEO9A&e=2098268015&scheme=https
 #EXTINF:-1 group-title="Спорт",Sky Sports Mix HD UK
