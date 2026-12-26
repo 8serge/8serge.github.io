@@ -401,7 +401,7 @@ http://88.218.242.237:8001/Romance_HD
 #EXTINF:-1 group-title="Кино",9‑1‑1
 http://88.218.242.237:8001/Suspense_HD
 #EXTINF:-1 group-title="Кино",Plan_B HD
-
+http://203.215.180.201:9001/play/a04u
 #EXTINF:-1 group-title="Кино",Star Cinema
 http://185.249.173.133:3333/play/a0a9/index.m3u8
 #https://edge-fast.evrideo.tv/4e160454-ffee-4efc-beb6-a141b0343f51_0_HLS/manifest.m3u8
@@ -445,7 +445,6 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=VHSka_HD.m3u8&se
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=VHS_Serial_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODc1MzE4OSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MTQ4Mzg5LCJzZXNzaW9uX2lkIjoiOGM3M2U2YjhmNmUxMWVlNzg3MWEyZjNjODQyOTM4ZTAiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.-wa4q9u-pE8_u0uEs3LVW7YtfjeT45oxPon5mCm77P0
 #EXTINF:-1 tvg-name="FAN-HD" group-title="Кино",FAN HD
 https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=FAN-HD.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODc1MzE4OSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MTQ4Mzg5LCJzZXNzaW9uX2lkIjoiOGM3M2U2YjhmNmUxMWVlNzg3MWEyZjNjODQyOTM4ZTAiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.-wa4q9u-pE8_u0uEs3LVW7YtfjeT45oxPon5mCm77P0
-
 
 #EXTINF:-1 tvg-name="Kinozal 1" group-title="Кинозалы",Шерлок Холмс и доктор Ватсон
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Kinozal_1.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODc1MzE4OSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MTQ4Mzg5LCJzZXNzaW9uX2lkIjoiOGM3M2U2YjhmNmUxMWVlNzg3MWEyZjNjODQyOTM4ZTAiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.-wa4q9u-pE8_u0uEs3LVW7YtfjeT45oxPon5mCm77P0
@@ -737,13 +736,6 @@ https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=-1
 http://195.189.60.252:13012/play/s918/index.m3u8
 #EXTINF:-1 group-title="Кинозалы",4ever Theater
 http://195.189.60.252:13012/play/s919/index.m3u8
-
-#EXTINF:-1 group-title="Кинозалы",RED THRILLER HD RU
-http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/171216.ts
-#EXTINF:-1 group-title="Кинозалы",RED PREMIUM HD RU
-http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/171215.ts
-#EXTINF:-1 group-title="Кинозалы",RED COMEDY HD RU
-http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/171209.ts
 
 #EXTINF:-1 group-title="Детские",ВСЕЛЕННАЯ РИКА И МОРТИ
 https://bl.rutube.ru/livestream/478a825bfd784e1e9de08ceceb3d2121/index.m3u8?s=iK2ULUGinPuNZWKOU7gSLw&e=2092679910&scheme=https
@@ -1050,8 +1042,6 @@ http://cdn-01.bonus-tv.ru:80/tvm_edge/tracks-v1a1/index.m3u8
 https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="kvartal_tv" group-title="Развлечения",Клюква ТВ
 https://klukva.mediacdn.ru/cdn/klukva/tracks-v1a1/rewind-10800.ts.m3u8
-#EXTINF:-1 group-title="Развлечения",REDDocu HD RU
-http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/138464.ts
 
 #EXTINF:-1 group-title="Спорт",Матч! HD
 https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=0TE_j0StNrZ8H2XrqyCxHA&e=2092679412&scheme=https
@@ -1089,13 +1079,13 @@ http://62.89.17.130:4451/play/a01d/index.m3u8
 #EXTINF:-1 group-title="Спорт",Eurosport 2 HD
 http://62.89.17.130:4451/play/a01m/index.m3u8
 #EXTINF:-1 group-title="Спорт",viju+ Sport HD
-http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/21898.ts
+http://203.215.180.201:9001/play/a04s
 #EXTINF:-1 group-title="Спорт",Бокс ТВ
 http://217.113.25.19:6333/play/a03h/index.m3u8
 #EXTINF:-1 group-title="Спорт",FightBox HD
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 #EXTINF:-1 group-title="Спорт",Extreme Sports
-http://176.113.48.221:8986/27
+https://flussonic.mkpnet.ru/tv-1a9441fd32d63873/video.m3u8
 #EXTINF:-1 tvg-name="Start" group-title="Спорт",Старт
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Start.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODc1MzE4OSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MTQ4Mzg5LCJzZXNzaW9uX2lkIjoiOGM3M2U2YjhmNmUxMWVlNzg3MWEyZjNjODQyOTM4ZTAiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.-wa4q9u-pE8_u0uEs3LVW7YtfjeT45oxPon5mCm77P0
 #EXTINF:-1 group-title="Спорт",Старт Триумф
