@@ -738,6 +738,13 @@ http://195.189.60.252:13012/play/s918/index.m3u8
 #EXTINF:-1 group-title="Кинозалы",4ever Theater
 http://195.189.60.252:13012/play/s919/index.m3u8
 
+#EXTINF:-1 group-title="Кинозалы",RED THRILLER HD RU
+http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/171216.ts
+#EXTINF:-1 group-title="Кинозалы",RED PREMIUM HD RU
+http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/171215.ts
+#EXTINF:-1 group-title="Кинозалы",RED COMEDY HD RU
+http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/171209.ts
+
 #EXTINF:-1 group-title="Детские",ВСЕЛЕННАЯ РИКА И МОРТИ
 https://bl.rutube.ru/livestream/478a825bfd784e1e9de08ceceb3d2121/index.m3u8?s=iK2ULUGinPuNZWKOU7gSLw&e=2092679910&scheme=https
 #EXTINF:-1 group-title="Детские",Disney Channel
@@ -1043,6 +1050,8 @@ http://cdn-01.bonus-tv.ru:80/tvm_edge/tracks-v1a1/index.m3u8
 https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="kvartal_tv" group-title="Развлечения",Клюква ТВ
 https://klukva.mediacdn.ru/cdn/klukva/tracks-v1a1/rewind-10800.ts.m3u8
+#EXTINF:-1 group-title="Развлечения",REDDocu HD RU
+http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/138464.ts
 
 #EXTINF:-1 group-title="Спорт",Матч! HD
 https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=0TE_j0StNrZ8H2XrqyCxHA&e=2092679412&scheme=https
@@ -1079,8 +1088,8 @@ https://xusjyfnxpsk.a.trbcdn.net/livemaster/2x3s2_live-jeoolhrj61r.smil/playlist
 http://62.89.17.130:4451/play/a01d/index.m3u8
 #EXTINF:-1 group-title="Спорт",Eurosport 2 HD
 http://62.89.17.130:4451/play/a01m/index.m3u8
-#EXTINF:-1 group-title="Спорт",viju+ Viasat Sport HD
-
+#EXTINF:-1 group-title="Спорт",viju+ Sport HD
+http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/21898.ts
 #EXTINF:-1 group-title="Спорт",Бокс ТВ
 http://217.113.25.19:6333/play/a03h/index.m3u8
 #EXTINF:-1 group-title="Спорт",FightBox HD
@@ -1118,11 +1127,21 @@ http://85.117.61.84/khl/index.m3u8
 #EXTINF:-1 group-title="Спорт",Астрахань.Ru Sport
 https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
 #EXTINF:-1 group-title="Спорт",Setanta Sports 1
-
+http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/23829.ts
 #EXTINF:-1 group-title="Спорт",Setanta Sports 2
-
+http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/10284.ts
 #EXTINF:-1 group-title="Спорт",Setanta Sports 3
 http://85.117.61.84/setanta3/index.m3u8
+
+#EXTINF:-1 group-title="Спорт",SPORT 4 RU
+http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/171221.ts
+#EXTINF:-1 group-title="Спорт",SPORT 3 RU
+http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/171220.ts
+#EXTINF:-1 group-title="Спорт",SPORT 2 RU
+http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/171219.ts
+#EXTINF:-1 group-title="Спорт",SPORT 1 RU
+http://clientportal.link:80/live/VWXdh3Lxhh239/wY9Imv577/171218.ts
+
 #EXTINF:-1 group-title="Спорт",Sky Sports Premier League HD UK
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=KOtJhtbR-CN1U6hKRgEO9A&e=2098268015&scheme=https
 #EXTINF:-1 group-title="Спорт",Sky Sports Mix HD UK
