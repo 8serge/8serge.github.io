@@ -379,7 +379,7 @@ https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=2b
 #EXTINF:-1 group-title="Кино",.red
 http://176.100.46.245:90/red/index.m3u8
 #EXTINF:-1 group-title="Кино",.sci-fi
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478541
+
 #EXTINF:-1 group-title="Кино",.black
 http://85.117.61.84/black/index.m3u8
 #EXTINF:-1 group-title="Кино",Shot TV
@@ -765,8 +765,8 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_7/variant.m3u8
 https://live.jtx-online.ru/memfs/e30ea533-4abf-4a88-91bc-73744ecfd06f.m3u8
 #EXTINF:-1 group-title="Детские",Детский
 http://37.110.246.247:48000/play/a024/index.m3u8
-#EXTINF:-1 group-title="Детские",КАПИТАН ФАНТАСТИКА
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478516
+#EXTINF:-1 tvg-name="HD Ginger" group-title="Детские",КАПИТАН ФАНТАСТИКА
+
 #EXTINF:-1 tvg-name="V gostyakh u skazki" group-title="Детские",В гостях у сказки HD
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=V_gostyakh_u_skazki.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODc1MzE4OSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MTQ4Mzg5LCJzZXNzaW9uX2lkIjoiOGM3M2U2YjhmNmUxMWVlNzg3MWEyZjNjODQyOTM4ZTAiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.-wa4q9u-pE8_u0uEs3LVW7YtfjeT45oxPon5mCm77P0
 #EXTINF:-1 tvg-name="Kinozal 10" group-title="Детские",Советские мультфильмы
@@ -990,7 +990,7 @@ http://185.121.1.163:8083/Avto24/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Авто Плюс
 http://178.217.49.14:6001/play/120/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Драйв
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478623
+
 #EXTINF:-1 group-title="Развлечения",Мото Драйв
 http://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 #EXTINF:-1 group-title="Развлечения",HHQ
