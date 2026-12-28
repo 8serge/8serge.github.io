@@ -84,7 +84,7 @@ http://217.113.25.19:6333/play/a03z/index.m3u8
 #EXTINF:-1 group-title="Информационные",BBC
 http://85.117.61.84/bbc/index.m3u8
 #EXTINF:1 group-title="Информационные",CNN
-
+http://195.250.89.111:490/play/a034
 #EXTINF:1 group-title="Информационные",DW
 
 #EXTINF:-1 group-title="Общественные",Россия К
@@ -995,7 +995,7 @@ http://185.121.1.163:8083/Avto24/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Авто Плюс
 http://178.217.49.14:6001/play/120/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Драйв
-
+http://195.250.89.111:490/play/a035
 #EXTINF:-1 group-title="Развлечения",Мото Драйв
 
 #EXTINF:-1 group-title="Развлечения",HHQ
