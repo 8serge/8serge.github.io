@@ -398,6 +398,8 @@ http://185.121.1.163:8083/Bollywood/index.m3u8
 http://85.117.61.84/tv21/index.m3u8
 #EXTINF:-1 group-title="Кино",Еврокино
 http://178.217.49.14:6001/play/27/index.m3u8
+#EXTINF:-1 group-title="Кино",KINOLIVING
+http://195.250.89.111:490/play/a03x/index.m3u8
 #EXTINF:-1 group-title="Кино",Scream HD
 http://88.218.242.237:8001/Scream_HD
 #EXTINF:-1 group-title="Кино",Vesna
