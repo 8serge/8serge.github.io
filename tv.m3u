@@ -352,9 +352,9 @@ https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
 https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
 #http://185.121.1.163:8083/TV1000/index.m3u8
 #EXTINF:-1 group-title="Кино",Viju TV1000 Новелла HD
-
+http://62.108.37.20:34568/play/a0uc/index.m3u8
 #EXTINF:-1 group-title="Кино",Viju TV1000 Romantica HD
-
+http://62.108.37.20:34568/play/a0vd/index.m3u8
 #EXTINF:-1 group-title="Кино",Viju+ Comedy HD
 https://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
 #EXTINF:-1 group-title="Кино",Viju+ Megahit HD
@@ -373,9 +373,11 @@ http://217.113.25.19:6333/play/a034/index.m3u8
 #EXTINF:-1 group-title="Кино",Amedia 2
 http://85.117.61.84/amedia2/index.m3u8
 #EXTINF:-1 tvg-name="FX" group-title="Кино",FX
-https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=n83WTAfn8P8cq1tASjq2sw&e=2095420669&scheme=https
+http://62.108.37.20:34568/play/a0ba/index.m3u8
+#https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=n83WTAfn8P8cq1tASjq2sw&e=2095420669&scheme=https
 #EXTINF:-1 tvg-name="FX Life" group-title="Кино",FX Life
-https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=2bJjIA0YdiyjXAz7tKf8Fw&e=2095420713&scheme=https
+http://62.108.37.20:34568/play/a0bb/index.m3u8
+#https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=2bJjIA0YdiyjXAz7tKf8Fw&e=2095420713&scheme=https
 #EXTINF:-1 group-title="Кино",.red
 http://176.100.46.245:90/red/index.m3u8
 #EXTINF:-1 group-title="Кино",.sci-fi
@@ -383,7 +385,7 @@ http://62.108.37.20:34568/play/a0om/index.m3u8
 #EXTINF:-1 group-title="Кино",.black
 http://85.117.61.84/black/index.m3u8
 #EXTINF:-1 group-title="Кино",Shot TV
-
+http://62.108.37.20:34568/play/a0ss/index.m3u8
 #EXTINF:-1 group-title="Кино",Кино ТВ
 http://vod.tuva.ru/kinotv/index.m3u8
 #EXTINF:-1 group-title="Кино",Cinema
@@ -884,7 +886,7 @@ https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=Km
 #EXTINF:-1 group-title="Развлечения",Охота и рыбалка
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Диалоги о рыбалке
-
+http://62.108.37.20:34568/play/a0ut/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Дикая Охота
 http://217.113.25.19:6333/play/a03x/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Дикая Рыбалка
