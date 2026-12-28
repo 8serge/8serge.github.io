@@ -8,7 +8,7 @@ https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R03_OTT_SIB_OMSK_1TV_OMSKOBL/va
 http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_4/variant.m3u8
 #EXTINF:-1 group-title="Общественные",Первый канал (+5)
 #EXTVLCOPT:http-user-agent="WINK/1.80.1 (AndroidTV/9) HlsWinkPlayer"
-http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_5/variant.m3u8
+http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_5/variant.m3u8https://pultik.click/917yw5h36.m3u
 #EXTINF:-1 group-title="Общественные",Первый канал (+6)
 #EXTVLCOPT:http-user-agent="WINK/1.80.1 (AndroidTV/9) HlsWinkPlayer"
 http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_6/variant.m3u8
@@ -346,11 +346,11 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Kinopokaz_HD.m3u
 #EXTINF:-1 group-title="Кино",Viju TV1000 HD
 https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
 #EXTINF:-1 group-title="Кино",Viju TV1000 Русское HD
-http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
-#https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
+https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
+#http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино",Viju TV1000 Action HD
-http://185.121.1.163:8083/TV1000/index.m3u8
-#https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
+https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
+#http://185.121.1.163:8083/TV1000/index.m3u8
 #EXTINF:-1 group-title="Кино",Viju TV1000 Новелла HD
 
 #EXTINF:-1 group-title="Кино",Viju TV1000 Romantica HD
@@ -798,7 +798,8 @@ https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
 #EXTINF:-1 tvg-name="russian ship HD" group-title="Детские",Плюс/Минус 16
 https://bl.rutube.ru/livestream/99d4597cea881a27cf7dd6e65a74dade/index.m3u8?s=vWQk6evxTOlUFaUSzXVZYA&e=2098031531&scheme=https
 #EXTINF:-1 tvg-name="Nickelodeon" group-title="Детские",Nickelodeon
-https://bl.rutube.ru/livestream/e902c1a059034a1537430b2aa5aedece/index.m3u8?s=7OEhaXE0UMY6hVv-eTMFTA&e=2095420559&scheme=https
+http://91.205.196.18:8000/play/a01r
+#https://bl.rutube.ru/livestream/e902c1a059034a1537430b2aa5aedece/index.m3u8?s=7OEhaXE0UMY6hVv-eTMFTA&e=2095420559&scheme=https
 #EXTINF:-1 tvg-name="Cartoon Network" group-title="Детские",Cartoon Network
 https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=Vs7cGVzVHImxjViyjnBXWA&e=2095420639&scheme=https
 #EXTINF:-1 tvg-name="Cartoonito" group-title="Детские",Cartoonito
