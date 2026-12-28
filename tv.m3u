@@ -267,9 +267,9 @@ http://178.217.49.14:6001/play/56/index.m3u8
 #EXTINF:-1  group-title="Кино" ,Gb Советское кино
 http://cdn.iptvcinema.ru/lb0/gm_sovietkino/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
 #EXTINF:-1 group-title="Кино",Советское кино
-
+http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 group-title="Кино",Классика Кино
-
+https://stitch.teletarget.ru/peerstv/movieclassic/index.m3u8
 #EXTINF:-1 group-title="Кино",НТВ Сериал
 https://cdn.ntv.ru/th_serial/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино",НТВ Хит
@@ -897,7 +897,7 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=MyStihiya.m3u8&s
 #EXTINF:-1 tvg-name="HD Anim Fam" group-title="Развлечения",В мире животных
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=HD_Anim_Fam.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODc1MzE4OSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MTQ4Mzg5LCJzZXNzaW9uX2lkIjoiOGM3M2U2YjhmNmUxMWVlNzg3MWEyZjNjODQyOTM4ZTAiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.-wa4q9u-pE8_u0uEs3LVW7YtfjeT45oxPon5mCm77P0
 #EXTINF:-1 group-title="Развлечения",Аква ТВ
-
+http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Love Nature 4K
 https://jmp2.uk/stvp-USBA3400003IP
 #EXTINF:-1 group-title="Развлечения",Curiosity Stream
@@ -995,9 +995,9 @@ http://185.121.1.163:8083/Avto24/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Авто Плюс
 http://178.217.49.14:6001/play/120/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Драйв
-http://195.250.89.111:490/play/a035
+http://195.250.89.111:490/play/a035/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Мото Драйв
-
+http://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 #EXTINF:-1 group-title="Развлечения",HHQ
 https://bl.rutube.ru/livestream/2d7fa51716500fba52586d594201777f/index.m3u8?s=CWnRPnrACD5NsnvtIsP20A&e=2093170410&scheme=https
 #EXTINF:-1 group-title="Развлечения",ВДОХ
@@ -1025,7 +1025,7 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=HD_Russkiy_Extre
 #EXTINF:-1 group-title="Развлечения",Ultra 4K Extreme
 
 #EXTINF:-1 group-title="Развлечения",Nautical Channel
-
+http://144.64.90.239:8003/play/a02x/index.m3u8
 #EXTINF:-1 group-title="Развлечения",Big planet
 http://176.113.48.221:8986/87
 #EXTINF:-1 group-title="Развлечения",Museum 4K
@@ -1126,7 +1126,7 @@ http://85.117.61.84/setanta3/index.m3u8
 #EXTINF:-1 group-title="Спорт",Sky Sports Premier League HD UK
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=KOtJhtbR-CN1U6hKRgEO9A&e=2098268015&scheme=https
 #EXTINF:-1 group-title="Спорт",Sky Sports Mix HD UK
-
+http://31.43.191.125:8080/restream/restream/1670
 #EXTINF:-1 group-title="Спорт",Sky Sports Tennis
 https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=_PUiJW7p_JQKt-5H3Z9XnA&e=2098267968&scheme=https
 #EXTINF:-1 group-title="Спорт",Sky Sports Golf HD UK
@@ -1140,7 +1140,11 @@ https://bl.rutube.ru/livestream/4266247d1ad0f1fea9f151b20c5fd4c7/index.m3u8?s=eb
 #EXTINF:-1 group-title="Спорт",NBA TV HD US
 https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8?s=_wliYlUDxei7smWFqVkZ3A&e=2098268062&scheme=https
 #EXTINF:-1 group-title="Спорт",TNT Sports 1 HD UK
-
+http://31.43.191.125:8080/restream/restream/1687
+#EXTINF:-1 group-title="Спорт",TNT SPORTS 3 HD EN
+http://31.43.191.125:8080/restream/restream/1689
+#EXTINF:-1 group-title="Спорт",TNT SPORTS 4 HD EN
+http://31.43.191.125:8080/restream/restream/1710
 #EXTINF:-1 group-title="Спорт",NFL Network US
 https://bl.rutube.ru/livestream/179c2a4900d9f5090a66d724bab88a5b/index.m3u8?s=QKIk1UboLcaRMsQoHuQMuw&e=2098268303&scheme=https
 #EXTINF:-1 group-title="Спорт",Unbeaten
