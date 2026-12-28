@@ -1086,6 +1086,8 @@ http://217.113.25.19:6333/play/a03h/index.m3u8
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 #EXTINF:-1 group-title="Спорт",Extreme Sports
 https://flussonic.mkpnet.ru/tv-1a9441fd32d63873/video.m3u8
+#EXTINF:-1 group-title="Спорт",Trace Sport Stars
+http://176.113.48.221:8986/63
 #EXTINF:-1 tvg-name="Start" group-title="Спорт",Старт
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Start.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5ODc1MzE4OSwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MTQ4Mzg5LCJzZXNzaW9uX2lkIjoiOGM3M2U2YjhmNmUxMWVlNzg3MWEyZjNjODQyOTM4ZTAiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.-wa4q9u-pE8_u0uEs3LVW7YtfjeT45oxPon5mCm77P0
 #EXTINF:-1 group-title="Спорт",Старт Триумф
