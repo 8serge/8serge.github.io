@@ -1140,8 +1140,6 @@ http://85.117.61.84/setanta3/index.m3u8
 
 #EXTINF:-1 group-title="Спорт",Sky Sports Premier League HD UK
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=KOtJhtbR-CN1U6hKRgEO9A&e=2098268015&scheme=https
-#EXTINF:-1 group-title="Спорт",Sky Sports Mix HD UK
-http://31.43.191.125:8080/restream/restream/1670
 #EXTINF:-1 group-title="Спорт",Sky Sports Tennis
 https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=_PUiJW7p_JQKt-5H3Z9XnA&e=2098267968&scheme=https
 #EXTINF:-1 group-title="Спорт",Sky Sports Golf HD UK
@@ -1154,12 +1152,6 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7X
 https://bl.rutube.ru/livestream/4266247d1ad0f1fea9f151b20c5fd4c7/index.m3u8?s=ebS8AZNa8oEgqnm0tDUdAQ&e=2098268241&scheme=https
 #EXTINF:-1 group-title="Спорт",NBA TV HD US
 https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8?s=_wliYlUDxei7smWFqVkZ3A&e=2098268062&scheme=https
-#EXTINF:-1 group-title="Спорт",TNT Sports 1 HD UK
-http://31.43.191.125:8080/restream/restream/1687
-#EXTINF:-1 group-title="Спорт",TNT SPORTS 3 HD EN
-http://31.43.191.125:8080/restream/restream/1689
-#EXTINF:-1 group-title="Спорт",TNT SPORTS 4 HD EN
-http://31.43.191.125:8080/restream/restream/1710
 #EXTINF:-1 group-title="Спорт",NFL Network US
 https://bl.rutube.ru/livestream/179c2a4900d9f5090a66d724bab88a5b/index.m3u8?s=QKIk1UboLcaRMsQoHuQMuw&e=2098268303&scheme=https
 #EXTINF:-1 group-title="Спорт",Unbeaten
