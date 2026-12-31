@@ -276,8 +276,6 @@ http://217.113.25.19:6333/play/a013/index.m3u8
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Sovetskay_kinoclassica_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTA0MDkwMTY3MjIyOCIsImV4cCI6MTc5OTIyNTcwOCwiaHdpZCI6ImViMDIwMWNjNTM1MzE0ZWU2YmNhNmFmODQ2YzQwNmYzYjBlMDU5NjA3NmM4MDFlOWIxNzQwZmNiYmU5ODcyYmIiLCJsYXN0X3JlcV9kYXRlIjoxNzk4NjIwOTA4LCJzZXNzaW9uX2lkIjoiZmM1ZTNhMjM0NzBmZjQ1MjhhZTlmMmRmYzQ1OGZmZDciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.7kEPUp4mJioBsE4iI4Gh3RwsxmDALVAQ__lr4xWNAGU
 #EXTINF:-1 group-title="Кино",Ретро
 http://178.217.49.14:6001/play/56/index.m3u8
-#EXTINF:-1  group-title="Кино" ,Gb Советское кино
-http://cdn.iptvcinema.ru/lb0/gm_sovietkino/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
 #EXTINF:-1 group-title="Кино",Советское кино
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 group-title="Кино",Классика Кино
