@@ -951,9 +951,9 @@ http://88.218.242.237:8001/The_Explorers_HD
 #EXTINF:-1 tvg-logo="http://peaktv.su/img/logos/poznanie/travel-xp-hd.png" group-title="Развлечения",TravelXP HD
 
 #EXTINF:-1 tvg-name="History HD" group-title="Развлечения",History HD
-https://live.uspeh.my/8356/video.m3u8?token=SHojEqbvoHi83hSo
+
 #EXTINF:-1 tvg-name="History 2 HD" group-title="Развлечения",H2 HD
-https://live.uspeh.my/9226/video.m3u8?token=SHojEqbvoHi83hSo
+
 #EXTINF:-1 tvg-name="Точка. РФ" group-title="Развлечения",Точка. РФ
 http://217.113.25.19:6333/play/a00x/index.m3u8
 #EXTINF:-1 tvg-name="Техно 24" group-title="Развлечения",Техно 24
